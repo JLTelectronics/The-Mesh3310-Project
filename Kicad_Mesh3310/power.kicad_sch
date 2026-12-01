@@ -6024,7 +6024,7 @@
 				)
 			)
 		)
-		(property "Value" "TPS3420DDRYR"
+		(property "Value" "TPS3421EGDRYR"
 			(at 231.14000000000001 120.64999999999999 0)
 			(effects
 				(font
@@ -6041,7 +6041,7 @@
 				(hide yes)
 			)
 		)
-		(property "LCSC" "C1848416"
+		(property "LCSC" "C2067262"
 			(at 241.3 129.54 0)
 			(effects
 				(font
@@ -6068,7 +6068,7 @@
 				(hide yes)
 			)
 		)
-		(property "MPN" "TPS3420DDRYR"
+		(property "MPN" "TPS3421EGDRYR"
 			(at 241.3 129.54 0)
 			(effects
 				(font
@@ -9147,7 +9147,7 @@
 				(hide yes)
 			)
 		)
-		(property "LCSC" "C128539"
+		(property "LCSC" "C2915192"
 			(at 137.16 96.52 0)
 			(effects
 				(font
@@ -9174,7 +9174,7 @@
 				(hide yes)
 			)
 		)
-		(property "PN" "667-EVQ-PUA02K"
+		(property "PN" "667-EVQ-PUB02K"
 			(at 144.78 96.52 0)
 			(effects
 				(font
@@ -9183,7 +9183,7 @@
 				(hide yes)
 			)
 		)
-		(property "MPN" "667-EVQ-PUA02K"
+		(property "MPN" "667-EVQ-PUB02K"
 			(at 144.78 96.52 0)
 			(effects
 				(font
@@ -9768,7 +9768,7 @@
 		)
 		(uuid "a1a93e44-2822-4ae4-ace4-27fec3ad90d9")
 	)
-	(text "SW18 aan/uit: korte druk als uit = aan (MAX16054).\nAan: Q8 blokkeert de knop; firmware leest hem op P0.26\n(laag = ingedrukt) en doet zelf standby / uit via P0.02 (hoog = uit).\nLang ingedrukt (7,5 s, 6-9 s): U15 (TPS3420) trekt KNOP_IN laag\ntot je loslaat = voeding hard uit, ook als de firmware hangt."
+	(text "SW18 aan/uit: korte druk als uit = aan (MAX16054).\nAan: Q8 blokkeert de knop; firmware leest hem op P0.26\n(laag = ingedrukt) en doet zelf standby / uit via P0.02 (hoog = uit).\nLang ingedrukt (7,5 s, 6-9 s): U15 (TPS3421) trekt KNOP_IN 400 ms laag\n= voeding hard uit, ook als de firmware hangt."
 		(exclude_from_sim no)
 		(at 210.82 107.95 0)
 		(effects

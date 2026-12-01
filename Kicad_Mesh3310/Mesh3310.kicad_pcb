@@ -747,7 +747,7 @@
 				)
 			)
 		)
-		(property "Value" "TPS3420DDRYR"
+		(property "Value" "TPS3421EGDRYR"
 			(at 0 1.68 0)
 			(layer "F.Fab")
 			(uuid "b3f8f470-6a47-437b-9f82-cd981c322bb8")
@@ -19233,7 +19233,7 @@
 				)
 			)
 		)
-		(property "PN" "667-EVQ-PUA02K"
+		(property "PN" "667-EVQ-PUB02K"
 			(at 0 0 180)
 			(unlocked yes)
 			(layer "F.Fab")
@@ -19246,7 +19246,7 @@
 				)
 			)
 		)
-		(property "MPN" "667-EVQ-PUA02K"
+		(property "MPN" "667-EVQ-PUB02K"
 			(at 0 0 180)
 			(unlocked yes)
 			(layer "F.Fab")

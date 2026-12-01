@@ -22,7 +22,7 @@ The Nokia 3310 is famous for its durability, tactile keypad and ergonomic design
 | Bluetooth antenna | On-board 2.4 GHz chip antenna |
 | Power | TI BQ24074 charger + TPS63031 buck-boost, original 3310 battery contacts |
 | Charging / USB | Through the original bottom connector (USB data to the nRF52840) |
-| Display / input | Original PCD8544 monochrome LCD, full keypad with backlight, side power button (short press to firmware, 7.5 s hardware power-off via TPS3420) |
+| Display / input | Original PCD8544 monochrome LCD, full keypad with backlight, side power button (short press to firmware, 7.5 s hardware power-off via TPS3421) |
 | Audio | MAX98357A amplifier for the speaker, microphone, buzzer and vibration motor contacts |
 | Storage | 2 × 16 Mbit flash (MX25R1635F), one for each Nordic chip |
 | Firmware | Built to run Meshtastic and MeshCore |
