@@ -79,20 +79,27 @@
 	)
 	(pad "1" smd circle
 		(at 0.04 -0.04 90)
-		(size 1.5 1.5)
-		(layers "F.Cu" "F.Mask" "F.Paste")
+		(size 2 2)
+		(layers "F.Cu" "F.Mask")
 		(uuid "567a1f6a-7e0d-493e-b009-452e3c61b237")
 	)
 	(pad "2" smd custom
-		(at 1.21 -0.04)
+		(at 1.965 -0.04)
 		(size 0.2 0.2)
-		(layers "F.Cu" "F.Mask" "F.Paste")
+		(layers "F.Cu" "F.Mask")
 		(thermal_bridge_angle 90)
 		(options
 			(clearance outline)
 			(anchor circle)
 		)
-		(primitives)
+		(primitives
+			(gr_circle
+				(center -1.925 0)
+				(end 0 0)
+				(width 1.45)
+				(fill no)
+			)
+		)
 		(uuid "73b178ec-5c16-4aa5-9dfa-a85c157c6c8f")
 	)
 	(embedded_fonts no)
