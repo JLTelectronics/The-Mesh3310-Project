@@ -6221,7 +6221,7 @@
 			)
 		)
 	)
-	(global_label "VSS_PA"
+	(global_label "GND"
 		(shape output)
 		(at 101.6 148.59 0)
 		(fields_autoplaced yes)
@@ -6243,7 +6243,7 @@
 			)
 		)
 	)
-	(global_label "VSS_PA"
+	(global_label "GND"
 		(shape input)
 		(at 271.78 149.86 0)
 		(fields_autoplaced yes)

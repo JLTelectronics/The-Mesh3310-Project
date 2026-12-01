@@ -17,11 +17,11 @@
   (constraint clearance (min 0.3mm))
   (condition "(A.NetClass == 'LORA-RF' || A.NetClass == 'LTE-RF' || A.NetClass == 'BT-RF') && B.Type == 'Zone'"))
 
-# BLE-antennepin (ANT, H23) van de nRF52840 ligt tussen VSS_PA en DEC5 op 0,5 mm pitch:
+# BLE-antennepin (ANT, H23) van de nRF52840 ligt tussen VSS_PA (F23, sinds 01-12-2026 GND) en DEC5 op 0,5 mm pitch:
 # 0,2 mm vrije ruimte is bij de pin-uitloop fysiek onmogelijk (layout volgens Nordic-referentie).
 (rule "ble_ant_pin_uitloop"
   (constraint clearance (min 0.15mm))
-  (condition "A.NetName == 'ANT' && (B.NetName == 'VSS_PA' || B.NetName == '/MCU/DEC5') && A.insideCourtyard('U13')"))
+  (condition "A.NetName == 'ANT' && ((B.NetName == 'GND' && B.Type == 'Pad') || B.NetName == '/MCU/DEC5') && A.insideCourtyard('U13')"))
 
 # Testpunten TP6-TP13 onderaan vormen samen het pogo-pin-raster van de testmal;
 # hun courtyards overlappen bewust (de pads zelf houden wel afstand).
