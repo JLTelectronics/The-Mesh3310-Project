@@ -35,6 +35,7 @@ for sg in B.segs:
         p = min(cp, key=lambda p: p['g'].area); pc = p['c']
         if math.dist(E, pc) < 0.02 or p['g'].buffer(-1e-3).contains(Point(A)): continue
         if key(E) in viapts: continue
+        if len(ends[(key(E), ly)]) > 1: continue          # knik, geen spooreinde
         kname = 'ctr:%s.%s:%s@%.3f,%.3f' % (p['ref'], p['pn'], ly, E[0], E[1])
         if kname in EXCL: continue
         # pads met een groot oppervlak (contacten, connectoren, EP): alleen als het eind duidelijk scheef zit

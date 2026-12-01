@@ -3,10 +3,15 @@ from shapely.geometry import Point,box
 from shapely import affinity
 s=open(sys.argv[1],encoding='utf-8').read()
 nets={m.group(1):m.group(2) for m in re.finditer(r'^\t\(net (\d+) "([^"]*)"\)',s,re.M)}
+def netname(b):
+    m=re.search(r'\(net (\d+)\)',b)
+    if m: return nets.get(m.group(1))
+    m=re.search(r'\(net "([^"]*)"\)',b)
+    return m.group(1) if m else None
 vias=[]
 for m in re.finditer(r'\n\t\(via\n(.*?)\n\t\)',s,re.S):
     b=m.group(1); x,y=map(float,re.search(r'\(at ([-\d.]+) ([-\d.]+)\)',b).groups()); sz=float(re.search(r'\(size ([\d.]+)\)',b).group(1)); dr=float(re.search(r'\(drill ([\d.]+)\)',b).group(1))
-    vias.append((x,y,sz,dr,nets.get(re.search(r'\(net (\d+)\)',b).group(1))))
+    vias.append((x,y,sz,dr,netname(b)))
 pads=[]
 for fm in re.finditer(r'\n\t\(footprint "([^"]+)"(.*?)\n\t\)',s,re.S):
     lib=fm.group(1).split(':')[-1]; b=fm.group(2); at=re.search(r'\n\t\t\(at ([-\d.]+) ([-\d.]+)(?: ([-\d.]+))?\)',b)
@@ -21,7 +26,7 @@ for fm in re.finditer(r'\n\t\(footprint "([^"]+)"(.*?)\n\t\)',s,re.S):
         g=Point(0,0).buffer(w/2) if pm.group(3)=='circle' else box(-w/2,-h/2,w/2,h/2)
         g=affinity.translate(affinity.rotate(g,-prot),x,y)
         paste='Paste' in lys
-        nm=re.search(r'\(net \d+ "([^"]*)"\)',pb)
+        nm=re.search(r'\(net (?:\d+ )?"([^"]*)"\)',pb)
         pads.append((ref,pm.group(1),lib,g,paste,nm.group(1) if nm else None,('F' if 'F.Cu' in lys else 'B'),w*h))
 cat=collections.defaultdict(list)
 for x,y,sz,dr,n in vias:

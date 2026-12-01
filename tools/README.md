@@ -33,16 +33,22 @@ NETJES_GANG=0 NETJES_I2_KOST=3 ~/.local/venvs/pcb/bin/python router/netjes_per_n
     backlight-led-uitsparingen), niet met nul.
 - Werkt in KiCad 10-formaat en vult de zones met `kicad-cli` (de DRC draait met `--refill-zones`).
 
-## Losse scripts (shapely, op de tekst van het bord)
+## Losse scripts (shapely, op de tekst van het bord; KiCad 9- en 10-formaat)
+
+Volgorde na een routerronde: `pass_vias.py`/`pass_vias2.py` → `pass_center.py` → `pass_simplify.py`
+(`pass_simplify_uitsluiten.json`) → DRC met `--refill-zones --save-board` → `dangling.py` met die DRC-json → DRC → `gerbers.sh`.
+Na elke stap de DRC: 16 fouten (led-uitsparingen) en 0 open verbindingen.
 
 | Script | Wat |
 |---|---|
 | `kicadlib.py` | Bord inlezen (ook custom pads en Edge.Cuts), afstanden controleren, vulling lokaal inkorten en wegschrijven |
 | `pass_vias.py` | Via's uit gesoldeerde pads naar een dog-bone ernaast |
+| `pass_vias2.py` | Wat `pass_vias.py` niet lukt: naar een bestaande via van hetzelfde net, kleinere dog-bone (0,35/0,2), of weg als de pad in de eigen vulling ligt (uitzonderingen in `pass_vias2_uitsluiten.json`: die splitsten de GND-vulling) |
+| `dangling.py` | DRC-meldingen `track_dangling`/`via_dangling` oplossen: overschietende einden naar het snijpunt, dode eindjes weg (draait met `/usr/bin/python3`, pcbnew) |
 | `pass_simplify.py` | Spoorketens rechttrekken (0/45/90°, geen stapjes) |
 | `pass_center.py` | Spooreinden naar het padmidden |
 | `j10fix.py` | Eenmalige reparatie van de oorluidspreker J10 (01-12-2026) |
-| `viapad.py`, `offcenter.py`, `corners2.py`, `parallel.py` | Analyses: via-in-pad, scheve spooreinden, bochten, parallelle sporen |
+| `viapad.py`, `offcenter.py`, `corners2.py`, `parallel.py` | Analyses: via-in-pad, scheve spooreinden (`offcenter.py bord lijst` geeft de lijst), bochten, parallelle sporen |
 | `filldiff.py`, `fillgrow.py` | Vulling vergelijken tussen twee borden |
 | `render.py` | PNG van een stuk van een koperlaag (`SCALE=px/mm`) |
 | `gerbers.sh` | Gerbers + boorbestanden opnieuw naar `productie/gerber` |

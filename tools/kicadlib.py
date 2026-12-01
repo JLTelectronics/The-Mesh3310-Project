@@ -82,6 +82,7 @@ class Board:
         pro = json.load(open(path.replace('.kicad_pcb', '.kicad_pro')))
         self.nets = {m.group(1): m.group(2) for m in re.finditer(r'^\t\(net (\d+) "([^"]*)"\)', s, re.M)}
         self.netid = {v: k for k, v in self.nets.items()}
+        self.v10 = not self.nets     # KiCad 10: (net "naam") in plaats van (net nummer)
         self.ncl = {c['name']: c['clearance'] for c in pro['net_settings']['classes']}
         self.assign = pro['net_settings'].get('netclass_assignments', {})
         self.pats = pro['net_settings'].get('netclass_patterns', [])
@@ -101,7 +102,7 @@ class Board:
     def clr(self, a, b):
         return max(self.ncl.get(self.nclass(a), 0.127), self.ncl.get(self.nclass(b), 0.127))
     def netof(self, b):
-        m = re.search(r'\(net \d+ "([^"]*)"\)', b)
+        m = re.search(r'\(net (?:\d+ )?"([^"]*)"\)', b)
         if m: return m.group(1)
         m = re.search(r'\(net (\d+)\)', b)
         return self.nets.get(m.group(1)) if m else None
@@ -231,13 +232,14 @@ class Board:
         sg = self.segs[sid]; self.removed.add(('seg', sid)); self.repl.append((sg['span'][0], sg['span'][1], ''))
     def remove_via(self, vid):
         v = self.vias[vid]; self.removed.add(('via', vid)); self.repl.append((v['span'][0], v['span'][1], ''))
+    def netref(self, n): return '"%s"' % n if self.v10 else self.netid[n]
     def new_seg(self, a, e, w, ly, n):
         self.add.append('\n\t(segment\n\t\t(start %g %g)\n\t\t(end %g %g)\n\t\t(width %g)\n\t\t(layer "%s")\n\t\t(net %s)\n\t\t(uuid "%s")\n\t)' % (
-            round(a[0], 4), round(a[1], 4), round(e[0], 4), round(e[1], 4), w, ly, self.netid[n], uuid.uuid4()))
+            round(a[0], 4), round(a[1], 4), round(e[0], 4), round(e[1], 4), w, ly, self.netref(n), uuid.uuid4()))
         self.add_copper(ly, seg_geom(a, e, w), n)
     def new_via(self, x, y, sz, dr, n):
         self.add.append('\n\t(via\n\t\t(at %g %g)\n\t\t(size %g)\n\t\t(drill %g)\n\t\t(layers "F.Cu" "B.Cu")\n\t\t(net %s)\n\t\t(uuid "%s")\n\t)' % (
-            round(x, 4), round(y, 4), sz, dr, self.netid[n], uuid.uuid4()))
+            round(x, 4), round(y, 4), sz, dr, self.netref(n), uuid.uuid4()))
         for ly in CU: self.add_copper(ly, Point(x, y).buffer(sz / 2, 16), n)
     def replace_text(self, start, end, text): self.repl.append((start, end, text))
 

@@ -153,6 +153,35 @@ def export(pad):
                 randen.append([[x0, y0], [x1, y0], [x1, y1], [x0, y1], [x0, y0]])
             else:
                 randen.append([pt(d.GetStart()), pt(d.GetEnd())])
+    # Edge.Cuts binnen footprints (Mesh3310: uitsparingen voor de backlight-led's): als randen meenemen
+    for fp in b.GetFootprints():
+        for d in fp.GraphicalItems():
+            if d.GetLayer() != pcbnew.Edge_Cuts:
+                continue
+            sh = d.GetShape()
+            if sh == pcbnew.SHAPE_T_CIRCLE:
+                c, r = d.GetCenter(), d.GetRadius()
+                randen.append([[round((c.x + r * math.cos(i * math.pi / 16)) / NM, 4),
+                                round((c.y + r * math.sin(i * math.pi / 16)) / NM, 4)] for i in range(33)])
+            elif sh == pcbnew.SHAPE_T_RECT:
+                pts = [pt(p) for p in d.GetRectCorners()]
+                randen.append(pts + [pts[0]])
+            elif sh == pcbnew.SHAPE_T_POLY:
+                for o in poly_pts(d.GetPolyShape()):
+                    randen.append(o + [o[0]])
+            elif sh == pcbnew.SHAPE_T_ARC:
+                c, r = d.GetCenter(), d.GetRadius()
+                a0 = math.atan2(d.GetStart().y - c.y, d.GetStart().x - c.x)
+                a1 = math.atan2(d.GetEnd().y - c.y, d.GetEnd().x - c.x)
+                am = math.atan2(d.GetArcMid().y - c.y, d.GetArcMid().x - c.x)
+                nrm = lambda a: a % (2 * math.pi)
+                if not (nrm(am - a0) < nrm(a1 - a0)):
+                    a0, a1 = a1, a0
+                span = nrm(a1 - a0)
+                randen.append([[round((c.x + r * math.cos(a0 + span * i / 12)) / NM, 4),
+                                round((c.y + r * math.sin(a0 + span * i / 12)) / NM, 4)] for i in range(13)])
+            else:
+                randen.append([pt(d.GetStart()), pt(d.GetEnd())])
     keep, vlak, in1_vlak = [], [], []
     for z in b.Zones():
         if z.GetIsRuleArea() and z.GetDoNotAllowTracks():
