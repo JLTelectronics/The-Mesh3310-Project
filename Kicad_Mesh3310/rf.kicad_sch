@@ -5279,7 +5279,7 @@
 				(hide yes)
 			)
 		)
-		(property "Datasheet" "https://jlcpcb.com/partdetail/478910-CL05C470JB51PNC/C472454"
+		(property "Datasheet" "https://jlcpcb.com/partdetail/FH-0201CG470J500NT/C62546"
 			(at 146.05 72.39 0)
 			(effects
 				(font
@@ -5297,7 +5297,7 @@
 				(hide yes)
 			)
 		)
-		(property "LCSC" "C881877"
+		(property "LCSC" "C62546"
 			(at 146.05 72.39 90)
 			(effects
 				(font

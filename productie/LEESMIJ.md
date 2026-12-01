@@ -25,7 +25,10 @@ Opnieuw maken: exporteer vanuit KiCad 9 (Plot + Drill Files, Position Files en B
 ## Onderdelen (LCSC)
 - Alle geplaatste onderdelen hebben een LCSC-nummer (veld `LCSC` in het schema). Zonder nummer: alleen pads/behuizingsdelen (SIM J3, J4, testpunten) en BT2 (niet geplaatst).
 - Keuze: op voorraad (≥ 500), dan basic > preferred > extended, dan de laagste prijs. 12 basic en 72 extended soorten; onderdelen ~$46 per bord (vooral nRF9151 $17 en nRF52840 $6). Elk extended-onderdeel kost bij JLC ~$3 laadkosten per order; de meeste zijn 0201-passieven (die zijn bij JLC nooit basic).
-- **Weinig voorraad** (vóór bestellen checken): U15 TPS3420DDRYR C1848416 (56 st.), SW18 C128539 (27 st.), U8 SKY65723 C2654196 (~330), U3 BQ24074 C54313 (~440), C77 C881877 (~875).
+- **Weinig voorraad** (JLC, 01-12-2026; vóór bestellen opnieuw checken): **SW18 EVQPUA02K C128539: 2 st.** (anders pre-order, min. 38, ~28 dagen), **U15 TPS3420DDRYR C1848416: 9 st.** (LCSC 0), U8 SKY65723 C2654196 (304), C15 33 pF C384825 (87), U7 USBLC6-2P6 C22390016 (~190), U3 BQ24074 C54313 (~520).
+- **Stuklijstcorrecties 01-12-2026:**
+  - **L5** (DC/DC-spoel nRF52840) had LCSC C1035, een Sunlord SDFL1608S100KTF van 3 mA / 1,85 Ω (signaalspoel). Nu **C194437 TDK MLZ1608N100LT000** (10 µH, 60 mA, 0,6 Ω), het onderdeel waar de datasheet-link en de datasheet in `datasheets/` al naar wezen.
+  - **C77** (47 pF, VR_PA SX1262): C881877 is niet meer leverbaar (0 voorraad, alleen consignatie, min. 15000). Nu **C62546 FH 0201CG470J500NT** (47 pF C0G ±5 %, zelfde serie als C45/C83).
 - Aangepast: C16/C17 van tantaal naar keramisch 0603 (C19702 10 µF, C59461 22 µF); X4 32,768 kHz met 9 pF laadcapaciteit (C97605), past bij C22/C29 van 15 pF.
 - Datasheets van alle actieve en bijzondere onderdelen: `Kicad_Mesh3310/datasheets/` (van de nRF9151 alleen de productbrief; de volledige specificatie staat op docs.nordicsemi.com).
 
