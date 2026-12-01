@@ -11090,7 +11090,7 @@
 				)
 			)
 		)
-		(property "Value" "120R@100MHz 1A"
+		(property "Value" "22R@100MHz 6A"
 			(at 161.2392 63.5 90)
 			(effects
 				(font
@@ -11107,7 +11107,7 @@
 				(hide yes)
 			)
 		)
-		(property "LCSC" "C14709"
+		(property "LCSC" "C710389"
 			(at 161.29 56.642 90)
 			(effects
 				(font

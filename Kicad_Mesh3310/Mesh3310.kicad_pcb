@@ -11012,7 +11012,7 @@
 				)
 			)
 		)
-		(property "Value" "120R@100MHz 1A"
+		(property "Value" "22R@100MHz 6A"
 			(at 0 1.43 0)
 			(layer "F.Fab")
 			(uuid "8036b9a8-914f-4c2b-b1bf-e9622d7626ae")
