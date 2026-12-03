@@ -27,14 +27,21 @@ The Nokia 3310 is famous for its durability, tactile keypad and ergonomic design
 | Storage | 2 × 16 Mbit flash (MX25R1635F), one for each Nordic chip |
 | Firmware | Built to run Meshtastic and MeshCore |
 
-## 🛠 Project Status: Rev. G – first prototypes being ordered 🏗️
+## 🛠 Project Status: Rev. G – ready to order 🏗️
 - The schematic is complete and passes ERC.
-- The **4-layer PCB** (1.0 mm, so it fits the original housing; JLCPCB 4-layer stackup with 3313 prepreg) is fully routed, passes DRC and matches the schematic.
+- The **4-layer PCB** (1.0 mm, so it fits the original housing; JLCPCB 4-layer stackup with 3313 prepreg) is fully routed and matches the schematic (all part fields synced).
+- The routing was cleaned up in December 2026: three passes with a grid router, by-hand fixes and scripted checks (no stubs or loose ends, track ends centred on pads, 0/45/90° geometry, power rails at 0.4 mm, 0.2 mm signal tracks, decoupling leads widened). RF lines, antenna keep-outs and the ground around them are unchanged; no foreign vias within 1 mm of RF copper.
+- Length matching is checked per interface (QSPI, USB, I2S, LoRa SPI, display, SIM, crystals); everything is far within what the bus speeds need.
 - Board outline, mounting holes, battery contacts, display, SIM, speakers, keypad and backlight LEDs match the original Nokia 3310 housing.
 - Controlled-impedance RF lines (50 Ω) and a solid ground plane under all three radios.
 - Every assembled part has an **LCSC part number**, ready for JLCPCB assembly.
 
-Next steps: the first 2 assembled prototypes are being ordered at JLCPCB (waiting for the nRF9151 via global sourcing). After that: tune the RF matching networks (LoRa chip antenna first) and start firmware bring-up.
+**Ordering notes (JLCPCB):**
+- Order **via-in-pad, filled and capped (POFV)**: required for the nRF52840 aQFN; a few other vias also sit in pads.
+- DRC shows 16 known *board edge clearance* errors at the backlight LEDs D5–D13: the reverse-mounted LEDs' pads reach into their own cut-out on purpose and that copper is milled away.
+- Do **not** run *Update footprints from library* in KiCad: 30 footprints differ from the library on purpose. Details are in `productie/LEESMIJ.md` (Dutch).
+
+Next steps: order the first assembled prototypes at JLCPCB (the nRF9151 via global sourcing), tune the RF matching networks (LoRa chip antenna first) and start firmware bring-up.
 
 | Top | Bottom (keypad side) |
 |---|---|
@@ -43,10 +50,11 @@ Next steps: the first 2 assembled prototypes are being ordered at JLCPCB (waitin
 ## 📂 Repository Layout
 | Folder | Contents |
 |---|---|
-| `Kicad_Mesh3310/` | KiCad 9 project (schematic, PCB, libraries, 3D models) |
+| `Kicad_Mesh3310/` | KiCad 10 project (schematic, PCB, libraries, 3D models) |
 | `Kicad_Mesh3310/datasheets/` | Datasheets of the main components |
 | `productie/` | Gerbers, drill files, BOM and pick-and-place files, plus manufacturing notes (Dutch). Upload `Mesh3310-JLC-stuklijst.csv` and `Mesh3310-JLC-positie.csv` to JLCPCB. |
 | `productie/variant-UFL/` | Assembly variant with LoRa on a U.FL connector instead of the chip antenna (same gerbers) |
+| `tools/` | Scripts used to route, clean up and check the board (router, DRC helpers, RF and length checks); see `tools/README.md` (Dutch) |
 | `afbeeldingen/` | Renders of the board |
 
 ## 🤝 How You Can Help
