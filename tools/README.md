@@ -56,7 +56,8 @@ Na elke stap de DRC: 16 fouten (led-uitsparingen) en 0 open verbindingen.
 | `net_terug.py` | Eén net terugzetten naar de routing uit een ander bord (`/usr/bin/python3 net_terug.py bron doel net`) |
 | `c34_swo_0312.py` | Eenmalig (03-12-2026): +3V3 AD23→C34/C40 en P1.00_SWO onder U13 |
 | `rare_stapjes.py` | Rapport: verspringingen (evenwijdig stuk, kort stapje, evenwijdig stuk), scherpe hoeken, stukken niet op 0/45/90°, bultjes (`… bord uit.json`) |
-| `glad.py` | Vondsten van `rare_stapjes.py` gladstrijken: stuk keten vervangen door ≤ 2 stukken 0/45/90°, of bij een scheef stuk het knikpunt langs het buurstuk schuiven |
+| `glad.py` | Vondsten van `rare_stapjes.py` gladstrijken: stuk keten vervangen door ≤ 2 stukken 0/45/90°, of bij een scheef stuk het knikpunt langs het buurstuk schuiven. `GLAD_SMAL=0.127`: signaalnetten (geen voeding/DEC/RF) mogen daarvoor smaller |
+| `col3_0312.py` | Eenmalig (03-12-2026): COL_3 langs Q5/Q6 recht, 0,127 mm |
 | `glad_via.py` | Zoals `glad.py`, maar mag losse vlak-via's (GND/+3V3 zonder sporen, > 1,5 mm van RF) tot 0,6 mm opschuiven als die het enige obstakel zijn |
 | `viapad_via.py` | Via-in-pad met hetzelfde idee; meldt per via wat er in de weg zit |
 | `stubs.py` | Rapport: sporen die over een pad-/viamidden heen schieten en dubbele verbindingen (lussen) per net |

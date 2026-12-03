@@ -51,6 +51,11 @@ def seg_at(n, ly, x, y):
         if d < 0.01 and (best is None or d < best[0]): best = (d, sg)
     return best[1] if best else None
 
+import os
+# GLAD_SMAL=0.127: als het op de eigen breedte niet past, een signaalspoor (geen voeding/DEC/RF) zo smal maken
+SMAL = float(os.environ['GLAD_SMAL']) if os.environ.get('GLAD_SMAL') else None
+VOEDING = ('GND', 'VSYS', 'VBUS', 'VBAT', '+3V3', 'DEC', 'VDD', 'VCC', 'SIM_VCC', 'POWER/VBAT')
+def smal_ok(n, w): return w > SMAL + 1e-6 and not any(k in n for k in VOEDING) and B.nclass(n) not in RF
 vondsten = json.load(open(VONDST)); report = []; used = set()
 def fix_scheef(v):
     """scheef stuk a-e: een knikpunt (vrij, met één buurstuk) langs dat buurstuk schuiven tot a-e op 0/45/90° ligt"""
@@ -117,17 +122,21 @@ for v in vondsten:
                 if any(inner(P, pp, path[1]) < 89.5 for pp in prevP) or any(inner(Q, path[-2], nn) < 89.5 for nn in nextQ): continue
                 if len(path) == 3 and inner(path[1], path[0], path[2]) < 89.5: continue
                 if LineString(path).hausdorff_distance(line) > 0.8: continue
-                gs = [seg_geom(path[k], path[k + 1], w) for k in range(len(path) - 1)]
-                if any(B.check(ly, g, n) for g in gs) or not all(hole_ok(g, n) for g in gs): continue
-                cand = (len(run) - (len(path) - 1), run, path)
+                wn = None
+                for wt in [w] + ([SMAL] if SMAL and smal_ok(n, w) else []):
+                    gs = [seg_geom(path[k], path[k + 1], wt) for k in range(len(path) - 1)]
+                    if any(B.check(ly, g, n) for g in gs) or not all(hole_ok(g, n) for g in gs): continue
+                    wn = wt; break
+                if wn is None: continue
+                cand = (len(run) - (len(path) - 1) - (0.5 if wn != w else 0), run, path, wn)
                 if best is None or cand[0] > best[0]: best = cand
                 break
             for idd in run: B.removed.discard(('seg', idd))
     if not best: report.append((v, 'NIET (geen ruimte)')); continue
-    _, run, path = best
+    _, run, path, wn = best
     for idd in run: B.remove_seg(idd); used.add(idd)
-    for k in range(len(path) - 1): B.new_seg(path[k], path[k + 1], w, ly, n)
-    report.append((v, '%d stukken -> %d' % (len(run), len(path) - 1)))
+    for k in range(len(path) - 1): B.new_seg(path[k], path[k + 1], wn, ly, n)
+    report.append((v, '%d stukken -> %d%s' % (len(run), len(path) - 1, '' if wn == w else ', breedte %.3f -> %.3f' % (w, wn))))
 for v, r in report: print('%-9s %-24s %-6s (%.2f, %.2f) %s' % (v['soort'], v['net'], v['laag'], v['x'], v['y'], r))
 print('glad', sum(1 for _, r in report if '->' in r), 'van', len(report))
 if MODE == 'write': print('zones', B.save())
