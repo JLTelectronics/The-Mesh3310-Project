@@ -139,7 +139,7 @@ for ch in chains:
                 if any(LineString([pt, pt]).distance(old_line) > MAXDEV for pt in path) or LineString(path).hausdorff_distance(LineString(P[i:j + 1])) > MAXDEV: continue
                 bad = None
                 for q in range(len(path) - 1):
-                    bad = B.check(ly, seg_geom(path[q], path[q + 1], w), n)
+                    bad = B.check(ly, seg_geom(path[q], path[q + 1], w), n) or B.check_hole_seg(seg_geom(path[q], path[q + 1], w), n)
                     if bad: break
                 if bad: continue
                 found = (c, j); break

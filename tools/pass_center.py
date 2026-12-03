@@ -65,7 +65,7 @@ for sg in B.segs:
             # de laatste stap moet de pad binnenkomen, niet eerst over een andere pad lopen
             bad = None
             for i in range(len(path) - 1):
-                bad = B.check(ly, seg_geom(path[i], path[i + 1], sg['w']), sg['n'])
+                bad = B.check(ly, seg_geom(path[i], path[i + 1], sg['w']), sg['n']) or B.check_hole_seg(seg_geom(path[i], path[i + 1], sg['w']), sg['n'])
                 if bad: break
             if bad: why = bad; continue
             chosen = path; break

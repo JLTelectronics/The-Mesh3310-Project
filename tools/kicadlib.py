@@ -206,6 +206,12 @@ class Board:
             if on != n and g.distance(og) < self.clr(n, on) - 1e-4: return '%s te dicht bij nieuw koper %s' % (ly, on)
         if g.distance(self.edge) < 0.3: return 'bordrand'
         return None
+    def check_hole_seg(self, g, n, marge=0.205):
+        """koper g (spoor) tot gaten van andere netten: minstens 0,2 mm (+ afronding)"""
+        for k in self.holetree.query(g.buffer(0.3)):
+            hg, hn, tag = self.holes[k]
+            if hn != n and tag not in self.removed and g.distance(hg) < marge: return 'gat %s %s' % (tag, hn)
+        return None
     def check_hole(self, x, y, dr, n, ignore=()):
         hole = Point(x, y).buffer(dr / 2, 16)
         for k in self.holetree.query(hole.buffer(0.5)):
