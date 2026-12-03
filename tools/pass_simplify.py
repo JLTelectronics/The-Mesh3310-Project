@@ -80,6 +80,34 @@ def has_attachment(ch):
         if min(math.dist(q, ch['pts'][0]), math.dist(q, ch['pts'][-1])) < v['sz'] / 2 + 1e-3: continue
         if line.distance(Point(q)) < v['sz'] / 2 + ch['w'] / 2: return True
     return False
+
+def touched(ch):
+    """indices i van de stukken pts[i]-pts[i+1] waar iets anders van hetzelfde net op aansluit"""
+    ids = set(ch['ids']); P = ch['pts']; out = set()
+    segl = [LineString([P[i], P[i + 1]]) for i in range(len(P) - 1)]
+    pts = [(p, ch['w'] / 2 + 1e-3) for sid, p in endpts_by[(ch['ly'], ch['n'])] if sid not in ids]
+    pts += [((v['x'], v['y']), v['sz'] / 2 + ch['w'] / 2) for v in B.vias if v['n'] == ch['n']]
+    for q, r in pts:
+        if key(q) in (key(P[0]), key(P[-1])): continue
+        for i, L in enumerate(segl):
+            if L.distance(Point(q)) < r:
+                # raakt alleen een hoekpunt dat toch blijft staan (begin/eind)? dan niet vastzetten
+                if (i == 0 and math.dist(q, P[0]) < r) or (i == len(segl) - 1 and math.dist(q, P[-1]) < r): continue
+                out.add(i)
+    return out
+def split_chains(chs):
+    res = []
+    for ch in chs:
+        if not has_attachment(ch): res.append(ch); continue
+        t = touched(ch); P = ch['pts']; run = []
+        for i in range(len(P) - 1):
+            if i in t:
+                if len(run) >= 2: res.append(dict(ch, ids=[ch['ids'][j] for j in run], pts=P[run[0]:run[-1] + 2]))
+                run = []
+            else: run.append(i)
+        if len(run) >= 2: res.append(dict(ch, ids=[ch['ids'][j] for j in run], pts=P[run[0]:run[-1] + 2]))
+    return res
+chains = split_chains(chains)
 for ch in chains:
     P = ch['pts']; ly, n, w = ch['ly'], ch['n'], ch['w']
     old_line = LineString(P)

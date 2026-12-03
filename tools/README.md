@@ -45,6 +45,9 @@ Na elke stap de DRC: 16 fouten (led-uitsparingen) en 0 open verbindingen.
 | `pass_vias.py` | Via's uit gesoldeerde pads naar een dog-bone ernaast |
 | `pass_vias2.py` | Wat `pass_vias.py` niet lukt: naar een bestaande via van hetzelfde net, kleinere dog-bone (0,35/0,2), of weg als de pad in de eigen vulling ligt (uitzonderingen in `pass_vias2_uitsluiten.json`: die splitsten de GND-vulling) |
 | `dedupe.py` | Dubbele spoorstukken weg (zelfde net/laag/eindpunten) en stukjes < 0,06 mm samenvoegen zonder dat de aansluitende sporen van richting veranderen (`DEDUPE_SKIP=dedupe_overslaan.json` voor plekken waar dat een afstandsfout gaf) |
+| `trapjes.py` | Reeksen korte stukken (< 0,35 mm) midden in een spoor vervangen door hoogstens twee stukken op 0/45/90°, met gat-afstand 0,2 mm |
+| `knikjes.py` | Rapport: zichtbare korte stukken tussen twee bochten |
+| `c34_swo_0312.py` | Eenmalig (03-12-2026): +3V3 AD23→C34/C40 en P1.00_SWO onder U13 |
 | `stubs.py` | Rapport: sporen die over een pad-/viamidden heen schieten en dubbele verbindingen (lussen) per net |
 | `lussen_0312.py` | Eenmalig (03-12-2026): drie dubbele pad-naar-via-verbindingen weg |
 | `dangling.py` | DRC-meldingen `track_dangling`/`via_dangling` oplossen: overschietende einden naar het snijpunt, dode eindjes weg (draait met `/usr/bin/python3`, pcbnew) |
