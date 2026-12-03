@@ -300,7 +300,7 @@ def netjes(R, d, teller, eigen, D, d_rand, binnen, keep, gnd_vlak, edt):
             D[kL] = edt(teller[kL] > 0)
         gelukt, nieuw_segs, nieuw_vias = probeer(net, c, los, vast)
         nieuw = maat(nieuw_segs, nieuw_vias, res) if gelukt else math.inf
-        beter = gelukt and nieuw < oud - 1.0
+        beter = gelukt and (nieuw < oud - 1.0 or bool(os.environ.get("NETJES_FORCEER")))   # FORCEER: ook als de oude route goedkoper is (bv. oude route in een nieuwe keepout)
         if beter:
             uit_netten.append(net); uit_sporen += nieuw_segs; uit_vias += nieuw_vias
             winst += (oud - nieuw) if los else 0

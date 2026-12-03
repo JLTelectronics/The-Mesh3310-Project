@@ -12,7 +12,8 @@ from shapely.geometry import Point, LineString
 from shapely.strtree import STRtree
 PCB, MODE = sys.argv[1], sys.argv[2]
 EXCL = set(json.load(open(sys.argv[3]))) if len(sys.argv) > 3 else set()
-KORT = 0.35
+import os
+KORT = float(os.environ.get("TRAP_KORT", "0.35"))
 B = Board(PCB)
 key = lambda p: (round(p[0], 3), round(p[1], 3))
 padlist = {ly: [p for p in B.pads if ly in p['layers']] for ly in CU}
@@ -35,7 +36,7 @@ def free_vertex(p, ly, n, w):
 def hole_ok(g, n):
     for k in B.holetree.query(g.buffer(0.3)):
         hg, hn, tag = B.holes[k]
-        if hn != n and g.distance(hg) < 0.2 - 1e-4: return False
+        if hn != n and g.distance(hg) < 0.205: return False   # 0,2 mm + marge (afronding)
     return True
 def paths(a, b):
     out = []; d = (b[0] - a[0], b[1] - a[1])
@@ -77,6 +78,7 @@ for sg in B.segs:
     for i in run: B.removed.add(('seg', i))
     best = None
     for path in sorted(paths(A, Z), key=len):
+        if len(path) - 1 >= len(run): continue     # alleen als het echt minder stukken worden (anders heen en weer)
         if any(inner(A, pp, path[1]) < 89.5 for pp in prevA) or any(inner(Z, path[-2], nn) < 89.5 for nn in nextZ): continue
         if len(path) == 3 and inner(path[1], path[0], path[2]) < 89.5: continue
         gs = [seg_geom(path[i], path[i + 1], w) for i in range(len(path) - 1)]

@@ -192,6 +192,27 @@ def export(pad):
             if z.GetNetname() == "GND":
                 vlak.extend(poly_pts(z.Outline()))
             in1_vlak.extend(poly_pts(z.Outline()))
+    if os.environ.get("ROUTER_RF_KEEPOUT"):
+        # rond RF-koper (sporen en pads van RF/ANT-netklassen) geen ander koper op F.Cu en dus geen via's van andere
+        # netten: de massastrook tussen RF-spoor en via-hek blijft heel. Afstand in mm.
+        d = float(os.environ["ROUTER_RF_KEEPOUT"])
+        def is_rf(item):
+            nc = item.GetNetClassName() if hasattr(item, "GetNetClassName") else ""
+            return any(k in nc for k in ("RF", "ANT"))
+        rings = []
+        for t in b.GetTracks():
+            if t.Type() != pcbnew.PCB_TRACE_T or t.GetLayer() != pcbnew.F_Cu or not is_rf(t): continue
+            a, e = t.GetStart(), t.GetEnd(); h = t.GetWidth() / 2 / NM + d
+            ax, ay, ex, ey = a.x / NM, a.y / NM, e.x / NM, e.y / NM
+            L = math.hypot(ex - ax, ey - ay) or 1e-6; ux, uy = (ex - ax) / L, (ey - ay) / L; nx_, ny_ = -uy, ux
+            ax, ay, ex, ey = ax - ux * h, ay - uy * h, ex + ux * h, ey + uy * h
+            rings.append([[ax + nx_ * h, ay + ny_ * h], [ex + nx_ * h, ey + ny_ * h], [ex - nx_ * h, ey - ny_ * h], [ax - nx_ * h, ay - ny_ * h]])
+        for fp in b.GetFootprints():
+            for pd in fp.Pads():
+                if not pd.IsOnLayer(pcbnew.F_Cu) or not is_rf(pd): continue
+                bbp = pd.GetBoundingBox(); x0, y0, x1, y1 = bbp.GetX() / NM - d, bbp.GetY() / NM - d, bbp.GetRight() / NM + d, bbp.GetBottom() / NM + d
+                rings.append([[x0, y0], [x1, y0], [x1, y1], [x0, y1]])
+        if rings: keep.append({"lay": ["F"], "poly": rings})
     bb = b.GetBoardEdgesBoundingBox()
     if os.environ.get("ROUTER_GEEN_IN2"):
         # In2 is het 3V3-vlak: geen nieuwe sporen erop (keepout over de hele print, alleen voor de router)

@@ -29,6 +29,9 @@ NETJES_GANG=0 NETJES_I2_KOST=3 ~/.local/venvs/pcb/bin/python router/netjes_per_n
     duur, `ROUTER_GEEN_IN2=1` verbiedt het.
   - Via's 0,45/0,25 mm (`NETJES_VIA_D`, `NETJES_VIA_DRILL`).
   - `NETJES_GANG=0`: geen terugval op de oude route (die gaf afstandsfouten).
+  - `ROUTER_RF_KEEPOUT=0.8`: binnen 0,8 mm van RF-koper (netklassen met RF/ANT) geen ander koper op F.Cu en dus geen
+    via's van andere netten (massastrook tussen RF-spoor en via-hek blijft heel). `NETJES_FORCEER=1`: nieuwe route ook
+    nemen als de oude goedkoper is (bv. omdat de oude in zo'n keepout ligt).
   - De keuring vergelijkt met het aantal DRC-fouten bij de start (de 16 bekende randmeldingen van de
     backlight-led-uitsparingen), niet met nul.
 - Werkt in KiCad 10-formaat en vult de zones met `kicad-cli` (de DRC draait met `--refill-zones`).
@@ -48,6 +51,8 @@ Na elke stap de DRC: 16 fouten (led-uitsparingen) en 0 open verbindingen.
 | `trapjes.py` | Reeksen korte stukken (< 0,35 mm) midden in een spoor vervangen door hoogstens twee stukken op 0/45/90°, met gat-afstand 0,2 mm |
 | `knikjes.py` | Rapport: zichtbare korte stukken tussen twee bochten |
 | `doorschiet_0312.py` | Eenmalig (03-12-2026): vier sporen recht door het padmidden (R55, C88, C82, C29) |
+| `mooi_0312.py` | Eenmalig (03-12-2026): VSYS bij U9 en FB1/U3, VBUS onder BT2, CHG bij X4 (B.Cu) |
+| `net_terug.py` | Eén net terugzetten naar de routing uit een ander bord (`/usr/bin/python3 net_terug.py bron doel net`) |
 | `c34_swo_0312.py` | Eenmalig (03-12-2026): +3V3 AD23→C34/C40 en P1.00_SWO onder U13 |
 | `stubs.py` | Rapport: sporen die over een pad-/viamidden heen schieten en dubbele verbindingen (lussen) per net |
 | `lussen_0312.py` | Eenmalig (03-12-2026): drie dubbele pad-naar-via-verbindingen weg |
