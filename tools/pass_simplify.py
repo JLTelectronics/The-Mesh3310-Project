@@ -74,7 +74,11 @@ def has_attachment(ch):
         if sid in ids or key(p) in ends: continue
         if line.distance(Point(p)) < ch['w'] / 2 + 1e-3: return True
     for v in B.vias:
-        if v['n'] == ch['n'] and key((v['x'], v['y'])) not in ends and line.distance(Point(v['x'], v['y'])) < v['sz'] / 2 + ch['w'] / 2: return True
+        q = (v['x'], v['y'])
+        if v['n'] != ch['n'] or key(q) in ends: continue
+        # via die het (blijvende) begin- of eindpunt al raakt: blijft verbonden
+        if min(math.dist(q, ch['pts'][0]), math.dist(q, ch['pts'][-1])) < v['sz'] / 2 + 1e-3: continue
+        if line.distance(Point(q)) < v['sz'] / 2 + ch['w'] / 2: return True
     return False
 for ch in chains:
     P = ch['pts']; ly, n, w = ch['ly'], ch['n'], ch['w']
