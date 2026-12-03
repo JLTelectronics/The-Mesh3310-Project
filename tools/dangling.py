@@ -14,7 +14,7 @@ V = lambda q: pcbnew.VECTOR2I(pcbnew.FromMM(q[0]), pcbnew.FromMM(q[1]))
 todo = []
 for x in d['violations']:
     if x['type'] != 'track_dangling': continue
-    m = re.match(r'Track \[(.*)\] on (\S+), length ([\d.]+) mm', x['items'][0]['description'])
+    m = re.match(r'Track \[(.*)\] on (\S+), length ([\d.e+-]+) mm', x['items'][0]['description'])
     todo.append((m.group(1), m.group(2), float(m.group(3))))
 gone = set()   # pas aan het eind echt weghalen (Remove tijdens de lus maakt objecten ongeldig)
 def tracks(): return [t for t in B.GetTracks() if t.m_Uuid.AsString() not in gone]

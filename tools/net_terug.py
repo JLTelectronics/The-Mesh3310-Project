@@ -1,11 +1,13 @@
-"""Eén net terugzetten naar de routing uit een ander bord (bv. main). gebruik: /usr/bin/python3 net_terug.py bron.kicad_pcb doel.kicad_pcb netnaam"""
+"""Eén net terugzetten naar de routing uit een ander bord (bv. main). gebruik: /usr/bin/python3 net_terug.py bron.kicad_pcb doel.kicad_pcb netnaam [laag]"""
 import sys, pcbnew
 src, dst, net = sys.argv[1], sys.argv[2], sys.argv[3]
+LAAG = sys.argv[4] if len(sys.argv) > 4 else None   # optioneel: alleen sporen op deze laag (bv. In2.Cu), geen via's
 S = pcbnew.LoadBoard(src)
 # eerst als gewone getallen bewaren: met twee borden tegelijk open raakt pcbnew in de war
 items = []
 for t in S.GetTracks():
     if t.GetNetname() != net: continue
+    if LAAG and (t.Type() != pcbnew.PCB_TRACE_T or S.GetLayerName(t.GetLayer()) != LAAG): continue
     if t.Type() == pcbnew.PCB_VIA_T: items.append(('via', t.GetPosition().x, t.GetPosition().y, t.GetWidth(pcbnew.F_Cu), t.GetDrill()))
     elif t.Type() == pcbnew.PCB_TRACE_T: items.append(('trk', t.GetStart().x, t.GetStart().y, t.GetEnd().x, t.GetEnd().y, t.GetWidth(), S.GetLayerName(t.GetLayer())))
     else: raise SystemExit('boog in %s: niet ondersteund' % net)

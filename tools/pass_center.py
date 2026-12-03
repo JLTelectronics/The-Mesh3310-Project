@@ -29,8 +29,8 @@ for sg in B.segs:
     for endk, othk in (('a', 'e'), ('e', 'a')):
         if sg['id'] in done_seg: break
         E = sg[endk]; A = sg[othk]; ly = sg['ly']
-        cp = [padlist[ly][k] for k in padtree[ly].query(Point(E))]
-        cp = [p for p in cp if p['n'] == sg['n'] and p['g'].buffer(1e-3).contains(Point(E))]
+        cp = [padlist[ly][k] for k in padtree[ly].query(Point(E).buffer(sg['w'] / 2 + 0.02))]
+        cp = [p for p in cp if p['n'] == sg['n'] and p['g'].buffer(sg['w'] / 2 + 0.02).contains(Point(E))]   # ook einden die net op/naast de padrand stoppen
         if not cp: continue
         p = min(cp, key=lambda p: p['g'].area); pc = p['c']
         if math.dist(E, pc) < 0.02 or p['g'].buffer(-1e-3).contains(Point(A)): continue
