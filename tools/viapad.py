@@ -13,9 +13,12 @@ for m in re.finditer(r'\n\t\(via\n(.*?)\n\t\)',s,re.S):
     b=m.group(1); x,y=map(float,re.search(r'\(at ([-\d.]+) ([-\d.]+)\)',b).groups()); sz=float(re.search(r'\(size ([\d.]+)\)',b).group(1)); dr=float(re.search(r'\(drill ([\d.]+)\)',b).group(1))
     vias.append((x,y,sz,dr,netname(b)))
 pads=[]
+dnp=set()
 for fm in re.finditer(r'\n\t\(footprint "([^"]+)"(.*?)\n\t\)',s,re.S):
     lib=fm.group(1).split(':')[-1]; b=fm.group(2); at=re.search(r'\n\t\t\(at ([-\d.]+) ([-\d.]+)(?: ([-\d.]+))?\)',b)
-    ref=re.search(r'\(property "Reference" "([^"]+)"',b).group(1); fx,fy=float(at[1]),float(at[2]); frot=float(at[3] or 0)
+    ref=re.search(r'\(property "Reference" "([^"]+)"',b).group(1)
+    if re.search(r'\(attr [^)]*\bdnp\b',b): dnp.add(ref)
+    fx,fy=float(at[1]),float(at[2]); frot=float(at[3] or 0)
     for pm in re.finditer(r'\(pad "([^"]*)" (\w+) (\w+)(.*?)\n\t\t\)',b,re.S):
         if pm.group(2)!='smd': continue
         pb=pm.group(4); lys=re.search(r'\(layers ([^)]*)\)',pb).group(1)
@@ -53,6 +56,8 @@ for k,lst in seen.items():
     pasted=[l for l in lst if l[1]]
     if not pasted: grp['geen soldeer (contact/DNP-pad)']+=1; continue
     lib,_,kind,ref,pn,dr,n,pnet=pasted[0]
+    if all(l[3] in dnp for l in pasted): grp['DNP (niet geplaatst)']+=1; continue
+    if lib.startswith(OK_LIBS) and pn=='' : grp['thermische pad (gebruikelijk)']+=1; continue
     big = any(l[0].startswith(OK_LIBS) for l in pasted) and (pn in ('74','25','17','11','9','33','EP','') or len(pn)>2 or lib.startswith('XCVR'))
     if lib.startswith('XCVR_NRF52840'): grp['nRF52840 aQFN (nodig)']+=1; continue
     if lib.startswith(OK_LIBS) and pn in ('74','25','17','11','9'): grp['thermische pad (gebruikelijk)']+=1; continue

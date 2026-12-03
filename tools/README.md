@@ -43,10 +43,11 @@ Na elke stap de DRC: 16 fouten (led-uitsparingen) en 0 open verbindingen.
 |---|---|
 | `kicadlib.py` | Bord inlezen (ook custom pads en Edge.Cuts), afstanden controleren, vulling lokaal inkorten en wegschrijven |
 | `pass_vias.py` | Via's uit gesoldeerde pads naar een dog-bone ernaast |
-| `pass_vias2.py` | Wat `pass_vias.py` niet lukt: naar een bestaande via van hetzelfde net, kleinere dog-bone (0,35/0,2), of weg als de pad in de eigen vulling ligt (uitzonderingen in `pass_vias2_uitsluiten.json`: die splitsten de GND-vulling) |
+| `pass_vias2.py` | Wat `pass_vias.py` niet lukt: naar een bestaande via van hetzelfde net, kleinere dog-bone (0,35/0,2), ruim zoeken in een rooster binnen 1,5 mm met via 0,35/0,2 of 0,3/0,15, of weg als de pad in de eigen vulling ligt (`pass_vias2_uitsluiten.json`: daar niet weghalen, het splitste de GND-vulling; verplaatsen mag wel). Bij NIET staat waarom (meestal: geen plek met 0,2 mm gat-afstand) |
 | `dedupe.py` | Dubbele spoorstukken weg (zelfde net/laag/eindpunten) en stukjes < 0,06 mm samenvoegen zonder dat de aansluitende sporen van richting veranderen (`DEDUPE_SKIP=dedupe_overslaan.json` voor plekken waar dat een afstandsfout gaf) |
 | `trapjes.py` | Reeksen korte stukken (< 0,35 mm) midden in een spoor vervangen door hoogstens twee stukken op 0/45/90°, met gat-afstand 0,2 mm |
 | `knikjes.py` | Rapport: zichtbare korte stukken tussen twee bochten |
+| `doorschiet_0312.py` | Eenmalig (03-12-2026): vier sporen recht door het padmidden (R55, C88, C82, C29) |
 | `c34_swo_0312.py` | Eenmalig (03-12-2026): +3V3 AD23→C34/C40 en P1.00_SWO onder U13 |
 | `stubs.py` | Rapport: sporen die over een pad-/viamidden heen schieten en dubbele verbindingen (lussen) per net |
 | `lussen_0312.py` | Eenmalig (03-12-2026): drie dubbele pad-naar-via-verbindingen weg |

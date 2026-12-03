@@ -9,7 +9,7 @@ Sporen op de andere laag die op de via eindigen worden opnieuw naar de nieuwe vi
 
 gebruik: pass_vias2.py bord.kicad_pcb positie.csv dry|write [uitsluiten.json]
 """
-import sys, math, json
+import sys, math, json, collections
 sys.path.insert(0, sys.path[0])
 from kicadlib import Board, seg_geom, CU
 from shapely.geometry import Point
@@ -79,7 +79,7 @@ for v in list(B.vias):
     if not pf: continue
     p, ly = pf
     key = 'via:%s.%s@%.3f,%.3f' % (p['ref'], p['pn'], v['x'], v['y'])
-    if key in EXCL: report.append((key, 'uitgesloten')); continue
+    noC = key in EXCL   # uitgesloten: alleen niet weghalen (C), verplaatsen mag wel
     n = v['n']; pc = p['c']; vp = (v['x'], v['y'])
     conns = []
     for sg in B.segs:
@@ -140,14 +140,39 @@ for v in list(B.vias):
                 if op is None: continue
                 done = ('B', [pc, q], (sz, dr), op); break
             if done: break
+    # B2. ruimer zoeken: rooster binnen 1,5 mm, via 0,35/0,2 of 0,3/0,15, aansluiten met hoogstens 2 stukken 0/45/90°
+    if not done:
+        cands = []
+        for sz, dr in ((0.35, 0.2), (0.3, 0.15)):
+            r = sz / 2
+            for ix in range(-30, 31):
+                for iy in range(-30, 31):
+                    q = (round(pc[0] + ix * 0.05, 4), round(pc[1] + iy * 0.05, 4))
+                    dq = math.dist(q, pc)
+                    if dq > 1.5 or Point(q).buffer(r, 16).distance(p['g']) < 0.1: continue
+                    cands.append((dq + (0.2 if sz < 0.35 else 0), q, sz, dr))
+        why = collections.Counter()
+        for _, q, sz, dr in sorted(cands):
+            r = sz / 2
+            if B.check_hole(q[0], q[1], dr, n): why['gat'] += 1; continue
+            if any(math.dist(nv[:2], q) - nv[4] / 2 - dr / 2 < 0.2 for nv in newvias): why['nieuwe via'] += 1; continue
+            if via_in_soldered_pad(q[0], q[1], sz): why['in andere pad'] += 1; continue
+            ringg = Point(q).buffer(r, 16)
+            bad = next((B.check(l2, ringg, n) for l2 in CU if B.check(l2, ringg, n)), None)
+            if bad: why['ring ' + bad.split(' ')[0]] += 1; continue
+            pth = next((pp for pp in sorted(paths(pc, q), key=len) if path_ok(pp, ly, n, wd, p)), None)
+            if pth is None: why['geen spoor'] += 1; continue
+            op = other_paths(q)
+            if op is None: why['andere laag'] += 1; continue
+            done = ('B', pth, (sz, dr), op); break
     # C. weg als de pad al in de eigen vulling ligt
-    if not done and n in VLAK and not other:
+    if not done and n in VLAK and not other and not noC:
         if any(zn == n and zg.intersects(p['g']) for zg, zn, zc, zi, fi in B.zfill[ly]):
             done = ('C', None, None, [])
     if not done:
         B.removed.discard(('via', v['id']))
         for sg, _ in other: B.removed.discard(('seg', sg['id']))
-        report.append((key, 'NIET')); continue
+        report.append((key, 'NIET ' + (str(dict(why)) if 'why' in dir() else ''))); continue
     kind, path, vs, op = done
     for sg, pth in op:
         B.remove_seg(sg['id'])
