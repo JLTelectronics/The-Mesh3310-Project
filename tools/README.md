@@ -52,6 +52,7 @@ Na elke stap de DRC: 16 fouten (led-uitsparingen) en 0 open verbindingen.
 | `knikjes.py` | Rapport: zichtbare korte stukken tussen twee bochten |
 | `doorschiet_0312.py` | Eenmalig (03-12-2026): vier sporen recht door het padmidden (R55, C88, C82, C29) |
 | `mooi_0312.py` | Eenmalig (03-12-2026): VSYS bij U9 en FB1/U3, VBUS onder BT2, CHG bij X4 (B.Cu) |
+| `mooi_0312b.py` | Eenmalig (03-12-2026): VSYS-knooppunt bij FB1 (B.Cu) |
 | `net_terug.py` | Eén net terugzetten naar de routing uit een ander bord (`/usr/bin/python3 net_terug.py bron doel net`) |
 | `c34_swo_0312.py` | Eenmalig (03-12-2026): +3V3 AD23→C34/C40 en P1.00_SWO onder U13 |
 | `stubs.py` | Rapport: sporen die over een pad-/viamidden heen schieten en dubbele verbindingen (lussen) per net |
