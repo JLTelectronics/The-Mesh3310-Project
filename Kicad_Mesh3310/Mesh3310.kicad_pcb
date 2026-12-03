@@ -443,6 +443,66 @@
 				)
 			)
 		)
+		(property "LCSC" "C5142550"
+			(at 0 0 0)
+			(layer "F.SilkS")
+			(hide yes)
+			(uuid "2643d588-6170-46c4-aefc-1696a3ded445")
+			(effects
+				(font
+					(size 1.27 1.27)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "Circuit Dojo PN" "CAP-15P-50V-0402"
+			(at 0 0 0)
+			(layer "F.SilkS")
+			(hide yes)
+			(uuid "62ea9720-17f2-46eb-a6ca-1a611ee4914f")
+			(effects
+				(font
+					(size 1.27 1.27)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "Voltage" ""
+			(at 0 0 0)
+			(layer "F.SilkS")
+			(hide yes)
+			(uuid "99f9b6e7-c42b-44d3-a612-fd26e91ab34b")
+			(effects
+				(font
+					(size 1.27 1.27)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "Manufacturer Part Number" ""
+			(at 0 0 0)
+			(layer "F.SilkS")
+			(hide yes)
+			(uuid "0ff68cce-f1eb-4fd1-b6fc-0c2aa9260db4")
+			(effects
+				(font
+					(size 1.27 1.27)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "Part Number" ""
+			(at 0 0 0)
+			(layer "F.SilkS")
+			(hide yes)
+			(uuid "8c61d890-27c4-4705-8025-e6b4b436f315")
+			(effects
+				(font
+					(size 1.27 1.27)
+					(thickness 0.15)
+				)
+			)
+		)
 		(path "/98e1aac4-af48-4762-9c2a-9b5d76c64f4f/dd542f24-9f6c-4382-b9de-b59e61dda88d")
 		(attr smd)
 		(duplicate_pad_numbers_are_jumpers no)
@@ -568,6 +628,54 @@
 			(layer "F.Fab")
 			(hide yes)
 			(uuid "4b186a1f-e4ed-4729-9c60-499012c553e0")
+			(effects
+				(font
+					(size 1.27 1.27)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "Circuit Dojo PN" "CAP-15P-50V-0402"
+			(at 0 0 0)
+			(layer "F.SilkS")
+			(hide yes)
+			(uuid "bbba792e-1867-427f-9e35-4a6ccff8917f")
+			(effects
+				(font
+					(size 1.27 1.27)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "Voltage" ""
+			(at 0 0 0)
+			(layer "F.SilkS")
+			(hide yes)
+			(uuid "5c04822f-5890-41e1-b683-89e924ca9a18")
+			(effects
+				(font
+					(size 1.27 1.27)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "Manufacturer Part Number" ""
+			(at 0 0 0)
+			(layer "F.SilkS")
+			(hide yes)
+			(uuid "0a16fe64-5c53-4d13-a714-05ac6952fbbc")
+			(effects
+				(font
+					(size 1.27 1.27)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "Part Number" ""
+			(at 0 0 0)
+			(layer "F.SilkS")
+			(hide yes)
+			(uuid "ffde827f-0db9-4742-a7cc-c62f1f69a219")
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -707,7 +815,7 @@
 				)
 			)
 		)
-		(property "LCSC" "C15195"
+		(property "LCSC" "C50391"
 			(at 0 0 270)
 			(unlocked yes)
 			(layer "F.Fab")
@@ -963,6 +1071,18 @@
 				)
 			)
 		)
+		(property "LCSC" "C3152012"
+			(at 0 0 0)
+			(layer "F.SilkS")
+			(hide yes)
+			(uuid "8c847339-cde7-4df1-a989-fe9c9fe631d9")
+			(effects
+				(font
+					(size 1.27 1.27)
+					(thickness 0.15)
+				)
+			)
+		)
 		(property ki_fp_filters "R_*")
 		(path "/cbcf5f36-d6bc-4a44-8f70-36ed899140c5/e6c421fb-065e-4f67-af59-7156f0f627bd")
 		(sheetname "/POWER/")
@@ -1109,6 +1229,18 @@
 			(effects
 				(font
 					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "LCSC" "C2654196"
+			(at 0 0 0)
+			(layer "F.SilkS")
+			(hide yes)
+			(uuid "208a48cb-06c1-4abc-9ebc-0472ee916b85")
+			(effects
+				(font
+					(size 1.27 1.27)
 					(thickness 0.15)
 				)
 			)
@@ -2215,7 +2347,7 @@
 				)
 			)
 		)
-		(property "LCSC" "C161321"
+		(property "LCSC" "C301911"
 			(at 0 0 180)
 			(unlocked yes)
 			(layer "F.Fab")
@@ -2468,6 +2600,18 @@
 			(effects
 				(font
 					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "LCSC" "C5355496"
+			(at 0 0 0)
+			(layer "F.SilkS")
+			(hide yes)
+			(uuid "37d535fa-8a99-4500-a9df-c7ff7ecc10f8")
+			(effects
+				(font
+					(size 1.27 1.27)
 					(thickness 0.15)
 				)
 			)
@@ -2745,6 +2889,66 @@
 				)
 			)
 		)
+		(property "LCSC" "C408130"
+			(at 0 0 0)
+			(layer "F.SilkS")
+			(hide yes)
+			(uuid "196e2e81-3283-4fa8-95de-7495da3f5ce2")
+			(effects
+				(font
+					(size 1.27 1.27)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "Voltage" ""
+			(at 0 0 0)
+			(layer "F.SilkS")
+			(hide yes)
+			(uuid "4a1facf5-e21f-4759-b93c-6f20161962cf")
+			(effects
+				(font
+					(size 1.27 1.27)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "Manufacturer Part Number" ""
+			(at 0 0 0)
+			(layer "F.SilkS")
+			(hide yes)
+			(uuid "c0ba4018-e4d7-45c2-9289-8023e3627b7f")
+			(effects
+				(font
+					(size 1.27 1.27)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "Part Number" ""
+			(at 0 0 0)
+			(layer "F.SilkS")
+			(hide yes)
+			(uuid "1f3996ef-bea9-41b5-b462-384b4603513c")
+			(effects
+				(font
+					(size 1.27 1.27)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "Circuit Dojo PN" "CAP-0.1U-50V-0402"
+			(at 0 0 0)
+			(layer "F.SilkS")
+			(hide yes)
+			(uuid "a8a3eb2e-2a6b-443a-a7f6-83197c82d91b")
+			(effects
+				(font
+					(size 1.27 1.27)
+					(thickness 0.15)
+				)
+			)
+		)
 		(path "/98e1aac4-af48-4762-9c2a-9b5d76c64f4f/d821ed6b-0e83-4c73-ace8-e528a5962e49")
 		(attr smd exclude_from_bom dnp)
 		(duplicate_pad_numbers_are_jumpers no)
@@ -2903,6 +3107,18 @@
 				)
 			)
 		)
+		(property "LCSC" "C3152012"
+			(at 0 0 0)
+			(layer "F.SilkS")
+			(hide yes)
+			(uuid "53e2d8aa-3a98-4999-b31a-031c83eddaee")
+			(effects
+				(font
+					(size 1.27 1.27)
+					(thickness 0.15)
+				)
+			)
+		)
 		(property ki_fp_filters "R_*")
 		(path "/56951be9-e7d0-42f1-a860-fb701fde1659/a7a39670-93fd-4702-90fe-63825c06abab")
 		(sheetname "/INTERFACES/")
@@ -3040,7 +3256,7 @@
 				)
 			)
 		)
-		(property "LCSC" "C82219"
+		(property "LCSC" "C301920"
 			(at 0 0 270)
 			(unlocked yes)
 			(layer "F.Fab")
@@ -3294,6 +3510,18 @@
 				)
 			)
 		)
+		(property "LCSC" "C473482"
+			(at 0 0 0)
+			(layer "F.SilkS")
+			(hide yes)
+			(uuid "7a4f5074-552d-4a07-bf10-e067095bc99e")
+			(effects
+				(font
+					(size 1.27 1.27)
+					(thickness 0.15)
+				)
+			)
+		)
 		(property ki_fp_filters "R_*")
 		(path "/cbcf5f36-d6bc-4a44-8f70-36ed899140c5/2dc69f9f-5565-4a47-8537-91f6096d5f34")
 		(sheetname "/POWER/")
@@ -3461,6 +3689,18 @@
 				)
 			)
 		)
+		(property "LCSC" "C2827254"
+			(at 0 0 0)
+			(layer "F.SilkS")
+			(hide yes)
+			(uuid "82671f14-b4d5-4432-a8e1-c13749fa92f5")
+			(effects
+				(font
+					(size 1.27 1.27)
+					(thickness 0.15)
+				)
+			)
+		)
 		(property ki_fp_filters "LED* LED_SMD:* LED_THT:*")
 		(path "/56951be9-e7d0-42f1-a860-fb701fde1659/f4379d82-3392-4165-b14f-e69c19caccb4")
 		(sheetname "/INTERFACES/")
@@ -3550,7 +3790,7 @@
 				)
 			)
 		)
-		(property "Datasheet" ""
+		(property "Datasheet" "https://jlcpcb.com/partdetail/13164-CL05A225MQ5NSNC/C12530"
 			(at 0 0 0)
 			(layer "F.Fab")
 			(hide yes)
@@ -3562,11 +3802,95 @@
 				)
 			)
 		)
-		(property "Description" ""
+		(property "Description" "Unpolarized capacitor, small symbol"
 			(at 0 0 0)
 			(layer "F.Fab")
 			(hide yes)
 			(uuid "27ba3e2e-d307-4973-a153-ffe47c027096")
+			(effects
+				(font
+					(size 1.27 1.27)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "LCSC" "C107370"
+			(at 0 0 0)
+			(layer "F.SilkS")
+			(hide yes)
+			(uuid "75b127d2-2a07-445d-87e2-2265bf731730")
+			(effects
+				(font
+					(size 1.27 1.27)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "Resource" ""
+			(at 0 0 0)
+			(layer "F.SilkS")
+			(hide yes)
+			(uuid "0062a28b-8515-4219-89d7-7fc94e0922e0")
+			(effects
+				(font
+					(size 1.27 1.27)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "pin1" ""
+			(at 0 0 0)
+			(layer "F.SilkS")
+			(hide yes)
+			(uuid "5609e7cc-8e4f-45b6-9741-e808d7440202")
+			(effects
+				(font
+					(size 1.27 1.27)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "pin2" ""
+			(at 0 0 0)
+			(layer "F.SilkS")
+			(hide yes)
+			(uuid "1fe86ed8-bf9b-4d0c-885e-3502fae0f868")
+			(effects
+				(font
+					(size 1.27 1.27)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "pin3" ""
+			(at 0 0 0)
+			(layer "F.SilkS")
+			(hide yes)
+			(uuid "99e2dc7c-ea5a-4fc0-9136-935e14aa7330")
+			(effects
+				(font
+					(size 1.27 1.27)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "pin4" ""
+			(at 0 0 0)
+			(layer "F.SilkS")
+			(hide yes)
+			(uuid "3344cf7f-4e05-4a07-bbe3-52f32460f77b")
+			(effects
+				(font
+					(size 1.27 1.27)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "pin5" ""
+			(at 0 0 0)
+			(layer "F.SilkS")
+			(hide yes)
+			(uuid "8e2058c3-53c0-4396-a9f1-b2f6bac489d2")
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -3688,7 +4012,7 @@
 				)
 			)
 		)
-		(property "Datasheet" ""
+		(property "Datasheet" "https://jlcpcb.com/partdetail/13164-CL05A225MQ5NSNC/C12530"
 			(at 0 0 90)
 			(layer "F.Fab")
 			(hide yes)
@@ -3700,11 +4024,95 @@
 				)
 			)
 		)
-		(property "Description" ""
+		(property "Description" "Unpolarized capacitor, small symbol"
 			(at 0 0 90)
 			(layer "F.Fab")
 			(hide yes)
 			(uuid "707f06c7-c140-4374-aa94-14ff563e06ed")
+			(effects
+				(font
+					(size 1.27 1.27)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "LCSC" "C107370"
+			(at 0 0 0)
+			(layer "F.SilkS")
+			(hide yes)
+			(uuid "aa7ba709-7333-41a7-9be6-5dbaaabeadc7")
+			(effects
+				(font
+					(size 1.27 1.27)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "Resource" ""
+			(at 0 0 0)
+			(layer "F.SilkS")
+			(hide yes)
+			(uuid "8b40e155-b3fc-4ebc-bb9f-46d6396f0e26")
+			(effects
+				(font
+					(size 1.27 1.27)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "pin1" ""
+			(at 0 0 0)
+			(layer "F.SilkS")
+			(hide yes)
+			(uuid "62caf0f5-32f3-475e-974b-873278e07537")
+			(effects
+				(font
+					(size 1.27 1.27)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "pin2" ""
+			(at 0 0 0)
+			(layer "F.SilkS")
+			(hide yes)
+			(uuid "d91e8077-4a0a-4948-8f28-601460a64338")
+			(effects
+				(font
+					(size 1.27 1.27)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "pin3" ""
+			(at 0 0 0)
+			(layer "F.SilkS")
+			(hide yes)
+			(uuid "00aa471f-5663-4608-b0a4-9be60a73de53")
+			(effects
+				(font
+					(size 1.27 1.27)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "pin4" ""
+			(at 0 0 0)
+			(layer "F.SilkS")
+			(hide yes)
+			(uuid "1504505f-4c77-44b0-87dd-c55aeab29483")
+			(effects
+				(font
+					(size 1.27 1.27)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "pin5" ""
+			(at 0 0 0)
+			(layer "F.SilkS")
+			(hide yes)
+			(uuid "15692d06-f44a-4391-bb2d-794481d2bbdc")
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -3876,6 +4284,18 @@
 				)
 			)
 		)
+		(property "LCSC" "C49653085"
+			(at 0 0 0)
+			(layer "F.SilkS")
+			(hide yes)
+			(uuid "9c6858f0-8e94-4cc7-a125-c80ea2c857a7")
+			(effects
+				(font
+					(size 1.27 1.27)
+					(thickness 0.15)
+				)
+			)
+		)
 		(property ki_fp_filters "R_*")
 		(path "/56951be9-e7d0-42f1-a860-fb701fde1659/34629fca-c630-4327-901c-9948c6d5674a")
 		(sheetname "/INTERFACES/")
@@ -4041,6 +4461,18 @@
 				)
 			)
 		)
+		(property "LCSC" "C2827254"
+			(at 0 0 0)
+			(layer "F.SilkS")
+			(hide yes)
+			(uuid "6da97d0b-7396-4599-899b-a425a89eafae")
+			(effects
+				(font
+					(size 1.27 1.27)
+					(thickness 0.15)
+				)
+			)
+		)
 		(property ki_fp_filters "LED* LED_SMD:* LED_THT:*")
 		(path "/56951be9-e7d0-42f1-a860-fb701fde1659/777ec857-cddb-41bb-90e7-226a22e62f3e")
 		(sheetname "/INTERFACES/")
@@ -4154,7 +4586,7 @@
 				)
 			)
 		)
-		(property "LCSC" "C15195"
+		(property "LCSC" "C50391"
 			(at 0 0 90)
 			(unlocked yes)
 			(layer "F.Fab")
@@ -4434,7 +4866,7 @@
 				)
 			)
 		)
-		(property "Datasheet" ""
+		(property "Datasheet" "https://www.ti.com/lit/ds/symlink/tps3420.pdf"
 			(at 0 0 0)
 			(unlocked yes)
 			(layer "F.Fab")
@@ -4447,12 +4879,36 @@
 				)
 			)
 		)
-		(property "Description" ""
+		(property "Description" "Push-button controller, reset when PB1 and PB2 low > 7.5 s"
 			(at 0 0 0)
 			(unlocked yes)
 			(layer "F.Fab")
 			(hide yes)
 			(uuid "b722dacc-597d-4285-8247-3b23a6419198")
+			(effects
+				(font
+					(size 1.27 1.27)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "LCSC" "C2067262"
+			(at 0 0 0)
+			(layer "F.SilkS")
+			(hide yes)
+			(uuid "7799e2a9-c4c3-4822-a2ec-567a27af5456")
+			(effects
+				(font
+					(size 1.27 1.27)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "MPN" "TPS3421EGDRYR"
+			(at 0 0 0)
+			(layer "F.SilkS")
+			(hide yes)
+			(uuid "9c203b4b-cac9-4f85-9188-564940d5f470")
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -4772,6 +5228,18 @@
 				)
 			)
 		)
+		(property "LCSC" "C5142550"
+			(at 0 0 0)
+			(layer "F.SilkS")
+			(hide yes)
+			(uuid "34fe69bb-dc0b-49a1-9a2d-f562d2c4f8cd")
+			(effects
+				(font
+					(size 1.27 1.27)
+					(thickness 0.15)
+				)
+			)
+		)
 		(property ki_fp_filters "C_*")
 		(path "/98e1aac4-af48-4762-9c2a-9b5d76c64f4f/7c6224dc-042e-4a83-af01-b04462f4a311")
 		(sheetname "/GSM/")
@@ -4911,7 +5379,7 @@
 				)
 			)
 		)
-		(property "LCSC" "C1525"
+		(property "LCSC" "C408130"
 			(at 0 0 0)
 			(unlocked yes)
 			(layer "F.Fab")
@@ -5481,6 +5949,18 @@
 				)
 			)
 		)
+		(property "LCSC" "C3152012"
+			(at 0 0 0)
+			(layer "F.SilkS")
+			(hide yes)
+			(uuid "cf61875a-5df0-4997-aa1d-ca43b3746865")
+			(effects
+				(font
+					(size 1.27 1.27)
+					(thickness 0.15)
+				)
+			)
+		)
 		(property ki_fp_filters "R_*")
 		(path "/56951be9-e7d0-42f1-a860-fb701fde1659/600e2e52-75bc-4dff-950a-25a33025be72")
 		(sheetname "/INTERFACES/")
@@ -5644,6 +6124,18 @@
 				)
 			)
 		)
+		(property "LCSC" "C304544"
+			(at 0 0 0)
+			(layer "F.SilkS")
+			(hide yes)
+			(uuid "84a33822-d089-4dc8-bc72-d48373e10a56")
+			(effects
+				(font
+					(size 1.27 1.27)
+					(thickness 0.15)
+				)
+			)
+		)
 		(property ki_fp_filters "R_*")
 		(path "/56951be9-e7d0-42f1-a860-fb701fde1659/8b3e1124-ab4f-4ddb-b7b3-7f1d655e87db")
 		(sheetname "/INTERFACES/")
@@ -5776,6 +6268,66 @@
 			(layer "F.Fab")
 			(hide yes)
 			(uuid "390d7c8e-514a-4b97-9d05-1e2509b9075c")
+			(effects
+				(font
+					(size 1.27 1.27)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "LCSC" "C408130"
+			(at 0 0 0)
+			(layer "F.SilkS")
+			(hide yes)
+			(uuid "8f8e1747-83d2-497b-b82f-59faa4fdd02c")
+			(effects
+				(font
+					(size 1.27 1.27)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "Circuit Dojo PN" "CAP-0.1U-50V-0402"
+			(at 0 0 0)
+			(layer "F.SilkS")
+			(hide yes)
+			(uuid "accc7967-4f1e-495f-9c4d-286ac0c925fd")
+			(effects
+				(font
+					(size 1.27 1.27)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "Voltage" ""
+			(at 0 0 0)
+			(layer "F.SilkS")
+			(hide yes)
+			(uuid "9ad913d8-f388-4b25-895d-a44691258ac2")
+			(effects
+				(font
+					(size 1.27 1.27)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "Manufacturer Part Number" ""
+			(at 0 0 0)
+			(layer "F.SilkS")
+			(hide yes)
+			(uuid "7b4ca350-c6d9-4acd-86b5-4ede19d6d978")
+			(effects
+				(font
+					(size 1.27 1.27)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "Part Number" ""
+			(at 0 0 0)
+			(layer "F.SilkS")
+			(hide yes)
+			(uuid "67d410a1-67bd-405b-b443-2d6a2db727af")
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -5941,6 +6493,18 @@
 				)
 			)
 		)
+		(property "LCSC" "C49653085"
+			(at 0 0 0)
+			(layer "F.SilkS")
+			(hide yes)
+			(uuid "486c7e2d-3139-4986-be29-e096c04d181b")
+			(effects
+				(font
+					(size 1.27 1.27)
+					(thickness 0.15)
+				)
+			)
+		)
 		(property ki_fp_filters "R_*")
 		(path "/56951be9-e7d0-42f1-a860-fb701fde1659/9c05ee13-8398-422d-a214-e84e6604ce46")
 		(sheetname "/INTERFACES/")
@@ -6079,7 +6643,7 @@
 				)
 			)
 		)
-		(property "LCSC" "C95361"
+		(property "LCSC" "C97605"
 			(at 0 0 90)
 			(unlocked yes)
 			(layer "F.Fab")
@@ -6828,6 +7392,174 @@
 				)
 			)
 		)
+		(property "LCSC" "C5687033"
+			(at 0 0 0)
+			(layer "F.SilkS")
+			(hide yes)
+			(uuid "968bcd98-4167-4ad8-8711-985aa763a2a3")
+			(effects
+				(font
+					(size 1.27 1.27)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "MF" "Macronix"
+			(at 0 0 0)
+			(layer "F.SilkS")
+			(hide yes)
+			(uuid "7f7a4f42-6efa-4b96-85b8-eee74cacdd2d")
+			(effects
+				(font
+					(size 1.27 1.27)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "MAXIMUM_PACKAGE_HEIGHT" "0.8 mm"
+			(at 0 0 0)
+			(layer "F.SilkS")
+			(hide yes)
+			(uuid "6c3e9f29-b414-4d1f-a9f0-492d5af79550")
+			(effects
+				(font
+					(size 1.27 1.27)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "Package" "None"
+			(at 0 0 0)
+			(layer "F.SilkS")
+			(hide yes)
+			(uuid "048923ba-11be-437f-a15a-6a626c94624b")
+			(effects
+				(font
+					(size 1.27 1.27)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "Price" "None"
+			(at 0 0 0)
+			(layer "F.SilkS")
+			(hide yes)
+			(uuid "1034456e-07e0-47f2-b446-1de34798a2a7")
+			(effects
+				(font
+					(size 1.27 1.27)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "Check_prices" "https://www.snapeda.com/parts/MX25R1635FZNIH0/Macronix/view-part/?ref=eda"
+			(at 0 0 0)
+			(layer "F.SilkS")
+			(hide yes)
+			(uuid "81f807a5-0e0f-4bce-b238-4d25a0461b8d")
+			(effects
+				(font
+					(size 1.27 1.27)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "STANDARD" "IPC 7351B"
+			(at 0 0 0)
+			(layer "F.SilkS")
+			(hide yes)
+			(uuid "6ea477b3-6bc8-4771-8403-1f22ae106036")
+			(effects
+				(font
+					(size 1.27 1.27)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "PARTREV" "1.6"
+			(at 0 0 0)
+			(layer "F.SilkS")
+			(hide yes)
+			(uuid "86bfa5c0-296e-4c7b-8846-b23cd4e20932")
+			(effects
+				(font
+					(size 1.27 1.27)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "SnapEDA_Link" "https://www.snapeda.com/parts/MX25R1635FZNIH0/Macronix/view-part/?ref=snap"
+			(at 0 0 0)
+			(layer "F.SilkS")
+			(hide yes)
+			(uuid "e78bdb2d-b66e-495a-8b3b-b6e882d48ea5")
+			(effects
+				(font
+					(size 1.27 1.27)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "MP" "MX25R1635FZNIH0"
+			(at 0 0 0)
+			(layer "F.SilkS")
+			(hide yes)
+			(uuid "f25f6629-4689-416c-a3e2-c321b609fb45")
+			(effects
+				(font
+					(size 1.27 1.27)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "Purchase-URL" "https://www.snapeda.com/api/url_track_click_mouser/?unipart_id=3229471&manufacturer=Macronix&part_name=MX25R1635FZNIH0&search_term=mx25r1635f"
+			(at 0 0 0)
+			(layer "F.SilkS")
+			(hide yes)
+			(uuid "71430a33-39a2-48c3-ae15-e5fbabb34d6b")
+			(effects
+				(font
+					(size 1.27 1.27)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "Description_1" "FLASH - NOR Memory IC 16Mb (2M x 8) SPI - Quad I/O 80 MHz 8-WSON (6x5)"
+			(at 0 0 0)
+			(layer "F.SilkS")
+			(hide yes)
+			(uuid "9dd3fb89-097e-4091-8b2b-d2d7e6d200d6")
+			(effects
+				(font
+					(size 1.27 1.27)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "Availability" "In Stock"
+			(at 0 0 0)
+			(layer "F.SilkS")
+			(hide yes)
+			(uuid "51b87414-9bf8-4e92-b692-3c84865d1cc1")
+			(effects
+				(font
+					(size 1.27 1.27)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "MANUFACTURER" "Macronix"
+			(at 0 0 0)
+			(layer "F.SilkS")
+			(hide yes)
+			(uuid "2845abdb-8de6-4ea0-9ccd-43857a2daa6f")
+			(effects
+				(font
+					(size 1.27 1.27)
+					(thickness 0.15)
+				)
+			)
+		)
 		(path "/98e1aac4-af48-4762-9c2a-9b5d76c64f4f/c40bc762-26bc-4c6a-ac5e-96f4daf9feee")
 		(attr smd)
 		(duplicate_pad_numbers_are_jumpers no)
@@ -7152,7 +7884,7 @@
 				)
 			)
 		)
-		(property "LCSC" "C32949"
+		(property "LCSC" "C387913"
 			(at 0 0 90)
 			(unlocked yes)
 			(layer "F.Fab")
@@ -7368,11 +8100,47 @@
 				)
 			)
 		)
-		(property "Description" ""
+		(property "Description" "Unpolarized capacitor"
 			(at 0 0 0)
 			(layer "F.Fab")
 			(hide yes)
 			(uuid "f45d7ef4-069f-4d1b-8433-1e3929a92b4c")
+			(effects
+				(font
+					(size 1.27 1.27)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "LCSC" "C52923"
+			(at 0 0 0)
+			(layer "F.SilkS")
+			(hide yes)
+			(uuid "d416ce81-5b90-4f87-943c-7f3441d3ee92")
+			(effects
+				(font
+					(size 1.27 1.27)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "MPN" "810-CGA2B3X7R1H104KB"
+			(at 0 0 0)
+			(layer "F.SilkS")
+			(hide yes)
+			(uuid "cd34d572-8cf6-4f08-997f-56200eec128c")
+			(effects
+				(font
+					(size 1.27 1.27)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "PN" "810-CGA2B3X7R1H104KB"
+			(at 0 0 0)
+			(layer "F.SilkS")
+			(hide yes)
+			(uuid "1f0ebe31-b6b7-4037-84dd-2af7bbcb1c08")
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -7518,7 +8286,7 @@
 				)
 			)
 		)
-		(property "LCSC" "C86065"
+		(property "LCSC" "C42144"
 			(at 0 0 180)
 			(unlocked yes)
 			(layer "F.Fab")
@@ -7742,6 +8510,18 @@
 			(layer "F.Fab")
 			(hide yes)
 			(uuid "4f32c932-05fc-48c2-a88f-380b3039c79a")
+			(effects
+				(font
+					(size 1.27 1.27)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "LCSC" "C19829475"
+			(at 0 0 0)
+			(layer "F.SilkS")
+			(hide yes)
+			(uuid "2233427b-ef20-4180-81f3-d6009f43b9fe")
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -8136,7 +8916,7 @@
 				)
 			)
 		)
-		(property "LCSC" "C1623"
+		(property "LCSC" "C7393835"
 			(at 0 0 90)
 			(unlocked yes)
 			(layer "F.Fab")
@@ -8390,6 +9170,18 @@
 				)
 			)
 		)
+		(property "LCSC" "C304544"
+			(at 0 0 0)
+			(layer "F.SilkS")
+			(hide yes)
+			(uuid "5e22feaa-d1ab-46b0-8bd8-0ba85e24a612")
+			(effects
+				(font
+					(size 1.27 1.27)
+					(thickness 0.15)
+				)
+			)
+		)
 		(property ki_fp_filters "R_*")
 		(path "/56951be9-e7d0-42f1-a860-fb701fde1659/ebe0220e-29a9-44a1-b6b5-a7b503fa6f89")
 		(sheetname "/INTERFACES/")
@@ -8517,11 +9309,47 @@
 				)
 			)
 		)
-		(property "Description" ""
+		(property "Description" "Unpolarized capacitor"
 			(at 0 0 90)
 			(layer "F.Fab")
 			(hide yes)
 			(uuid "a6a973c2-89c0-4f79-a679-a8c9c6835f80")
+			(effects
+				(font
+					(size 1.27 1.27)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "LCSC" "C15849"
+			(at 0 0 0)
+			(layer "F.SilkS")
+			(hide yes)
+			(uuid "2203f4cd-856d-4b68-8d61-5f5ca904586a")
+			(effects
+				(font
+					(size 1.27 1.27)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "MPN" "810-CGA2B3X7R1H104KB"
+			(at 0 0 0)
+			(layer "F.SilkS")
+			(hide yes)
+			(uuid "003bf68a-689a-42d2-ae7f-0081f26dca06")
+			(effects
+				(font
+					(size 1.27 1.27)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "PN" "810-CGA2B3X7R1H104KB"
+			(at 0 0 0)
+			(layer "F.SilkS")
+			(hide yes)
+			(uuid "39649258-f98f-4928-8fcd-178d401312f9")
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -8693,6 +9521,18 @@
 				)
 			)
 		)
+		(property "LCSC" "C304544"
+			(at 0 0 0)
+			(layer "F.SilkS")
+			(hide yes)
+			(uuid "d889bff1-31a8-4c80-b8bf-33811826e0f8")
+			(effects
+				(font
+					(size 1.27 1.27)
+					(thickness 0.15)
+				)
+			)
+		)
 		(property ki_fp_filters "R_*")
 		(path "/56951be9-e7d0-42f1-a860-fb701fde1659/b660bd96-58c5-4796-936b-3821f1120b6d")
 		(sheetname "/INTERFACES/")
@@ -8832,7 +9672,7 @@
 				)
 			)
 		)
-		(property "LCSC" "C1525"
+		(property "LCSC" "C408130"
 			(at 0 0 270)
 			(unlocked yes)
 			(layer "F.Fab")
@@ -9048,11 +9888,47 @@
 				)
 			)
 		)
-		(property "Description" ""
+		(property "Description" "Unpolarized capacitor"
 			(at 0 0 90)
 			(layer "F.Fab")
 			(hide yes)
 			(uuid "b2341235-1046-4baf-9037-cfd5add930ef")
+			(effects
+				(font
+					(size 1.27 1.27)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "LCSC" "C19666"
+			(at 0 0 0)
+			(layer "F.SilkS")
+			(hide yes)
+			(uuid "406ef519-47e9-47bf-88e0-a7862edd0851")
+			(effects
+				(font
+					(size 1.27 1.27)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "MPN" "810-CGA2B3X7R1H104KB"
+			(at 0 0 0)
+			(layer "F.SilkS")
+			(hide yes)
+			(uuid "407937bb-42e6-4b0d-b903-1d1b8798d13b")
+			(effects
+				(font
+					(size 1.27 1.27)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "PN" "810-CGA2B3X7R1H104KB"
+			(at 0 0 0)
+			(layer "F.SilkS")
+			(hide yes)
+			(uuid "df798352-dc67-49bd-bb32-9116232ab527")
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -9197,6 +10073,42 @@
 				)
 			)
 		)
+		(property "LCSC" "C19702"
+			(at 0 0 0)
+			(layer "F.SilkS")
+			(hide yes)
+			(uuid "c31fca2f-959d-47f9-92f9-dae912db385e")
+			(effects
+				(font
+					(size 1.27 1.27)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "MPN" "581-TAJB106K010SNJ"
+			(at 0 0 0)
+			(layer "F.SilkS")
+			(hide yes)
+			(uuid "289918e3-266e-4af5-a17f-b86308a98209")
+			(effects
+				(font
+					(size 1.27 1.27)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "PN" "581-TAJB106K010SNJ"
+			(at 0 0 0)
+			(layer "F.SilkS")
+			(hide yes)
+			(uuid "af898a33-a773-4bc3-a20c-9ebc0c3f8c63")
+			(effects
+				(font
+					(size 1.27 1.27)
+					(thickness 0.15)
+				)
+			)
+		)
 		(path "/56951be9-e7d0-42f1-a860-fb701fde1659/643a45cd-d317-4ac0-bf7c-02fbdf67d651")
 		(attr smd)
 		(duplicate_pad_numbers_are_jumpers no)
@@ -9322,11 +10234,47 @@
 				)
 			)
 		)
-		(property "Description" ""
+		(property "Description" "Polarized capacitor"
 			(at 0 0 270)
 			(layer "F.Fab")
 			(hide yes)
 			(uuid "9707a3d1-a2d6-4677-9b81-4ef72c429fea")
+			(effects
+				(font
+					(size 1.27 1.27)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "LCSC" "C59461"
+			(at 0 0 0)
+			(layer "F.SilkS")
+			(hide yes)
+			(uuid "c260c44f-509c-4b26-983b-a76e0150a5f2")
+			(effects
+				(font
+					(size 1.27 1.27)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "MPN" "74-293D476X9010B2TE3"
+			(at 0 0 0)
+			(layer "F.SilkS")
+			(hide yes)
+			(uuid "1154a5f9-02d1-46e6-9c6a-fa7eba95d8f5")
+			(effects
+				(font
+					(size 1.27 1.27)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "PN" "74-293D476X9010B2TE3"
+			(at 0 0 0)
+			(layer "F.SilkS")
+			(hide yes)
+			(uuid "d70601fd-2ac1-4178-83ca-860e43f5b21d")
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -9448,7 +10396,7 @@
 				)
 			)
 		)
-		(property "Datasheet" ""
+		(property "Datasheet" "https://jlcpcb.com/partdetail/17853-0402WGF0000TCE/C17168"
 			(at 0 0 90)
 			(layer "F.Fab")
 			(hide yes)
@@ -9460,11 +10408,95 @@
 				)
 			)
 		)
-		(property "Description" ""
+		(property "Description" "Resistor, small symbol"
 			(at 0 0 90)
 			(layer "F.Fab")
 			(hide yes)
 			(uuid "8fb23045-aa3f-42d7-8559-abf03eeca667")
+			(effects
+				(font
+					(size 1.27 1.27)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "LCSC" "C473473"
+			(at 0 0 0)
+			(layer "F.SilkS")
+			(hide yes)
+			(uuid "2efd04c7-8f25-4521-8622-233d674c9c43")
+			(effects
+				(font
+					(size 1.27 1.27)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "Resource" ""
+			(at 0 0 0)
+			(layer "F.SilkS")
+			(hide yes)
+			(uuid "e3e5083c-eea1-4216-a102-885e80b84f1e")
+			(effects
+				(font
+					(size 1.27 1.27)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "pin1" ""
+			(at 0 0 0)
+			(layer "F.SilkS")
+			(hide yes)
+			(uuid "e8dee9d3-571b-44bd-9c19-2c9d28937c4b")
+			(effects
+				(font
+					(size 1.27 1.27)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "pin2" ""
+			(at 0 0 0)
+			(layer "F.SilkS")
+			(hide yes)
+			(uuid "0d173054-be38-46db-8e0b-db044fdb79eb")
+			(effects
+				(font
+					(size 1.27 1.27)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "pin3" ""
+			(at 0 0 0)
+			(layer "F.SilkS")
+			(hide yes)
+			(uuid "b0f14b9c-e498-4071-b44a-66db76dd4d3a")
+			(effects
+				(font
+					(size 1.27 1.27)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "pin4" ""
+			(at 0 0 0)
+			(layer "F.SilkS")
+			(hide yes)
+			(uuid "828e6d8f-4640-44c0-a44c-f16aad464cc0")
+			(effects
+				(font
+					(size 1.27 1.27)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "pin5" ""
+			(at 0 0 0)
+			(layer "F.SilkS")
+			(hide yes)
+			(uuid "0cc7e8b1-760a-4cd4-a9d2-e69820e57a8f")
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -9628,6 +10660,18 @@
 			(effects
 				(font
 					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "LCSC" "C2128"
+			(at 0 0 0)
+			(layer "F.SilkS")
+			(hide yes)
+			(uuid "bf77ec92-89ec-4978-9e4a-041cfe376222")
+			(effects
+				(font
+					(size 1.27 1.27)
 					(thickness 0.15)
 				)
 			)
@@ -9881,7 +10925,7 @@
 				)
 			)
 		)
-		(property "Datasheet" ""
+		(property "Datasheet" "https://jlcpcb.com/partdetail/13164-CL05A225MQ5NSNC/C12530"
 			(at 0 0 90)
 			(layer "F.Fab")
 			(hide yes)
@@ -9893,11 +10937,95 @@
 				)
 			)
 		)
-		(property "Description" ""
+		(property "Description" "Unpolarized capacitor, small symbol"
 			(at 0 0 90)
 			(layer "F.Fab")
 			(hide yes)
 			(uuid "a0a3b05f-bfc0-4edc-8ab4-bd8d56ccf3d7")
+			(effects
+				(font
+					(size 1.27 1.27)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "LCSC" "C107370"
+			(at 0 0 0)
+			(layer "F.SilkS")
+			(hide yes)
+			(uuid "74958fed-bde8-46dd-9a24-c735ae92d3db")
+			(effects
+				(font
+					(size 1.27 1.27)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "Resource" ""
+			(at 0 0 0)
+			(layer "F.SilkS")
+			(hide yes)
+			(uuid "6717bf6a-b9d0-44ec-b087-b94df8efcc21")
+			(effects
+				(font
+					(size 1.27 1.27)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "pin1" ""
+			(at 0 0 0)
+			(layer "F.SilkS")
+			(hide yes)
+			(uuid "e5c2c171-95b8-4ad4-8f59-457141efe9b2")
+			(effects
+				(font
+					(size 1.27 1.27)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "pin2" ""
+			(at 0 0 0)
+			(layer "F.SilkS")
+			(hide yes)
+			(uuid "eadfc349-9f97-45c6-94a1-02932598b620")
+			(effects
+				(font
+					(size 1.27 1.27)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "pin3" ""
+			(at 0 0 0)
+			(layer "F.SilkS")
+			(hide yes)
+			(uuid "2f169834-e304-4c82-831d-1536a2297c02")
+			(effects
+				(font
+					(size 1.27 1.27)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "pin4" ""
+			(at 0 0 0)
+			(layer "F.SilkS")
+			(hide yes)
+			(uuid "9616ce4e-0c53-4fe1-b433-8f7fb064234e")
+			(effects
+				(font
+					(size 1.27 1.27)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "pin5" ""
+			(at 0 0 0)
+			(layer "F.SilkS")
+			(hide yes)
+			(uuid "cf1bb301-2dd0-46fa-8e7b-24996e0a6b20")
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -10036,6 +11164,66 @@
 			(layer "F.Fab")
 			(hide yes)
 			(uuid "98f88de7-c01c-4ac8-b81c-c89203cc9a2c")
+			(effects
+				(font
+					(size 1.27 1.27)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "LCSC" "C408130"
+			(at 0 0 0)
+			(layer "F.SilkS")
+			(hide yes)
+			(uuid "3747ff7e-3924-414c-82b9-bd8887f73837")
+			(effects
+				(font
+					(size 1.27 1.27)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "Circuit Dojo PN" "CAP-0.1U-50V-0402"
+			(at 0 0 0)
+			(layer "F.SilkS")
+			(hide yes)
+			(uuid "332c0af3-87c9-4c19-82af-3a07b5d13b08")
+			(effects
+				(font
+					(size 1.27 1.27)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "Voltage" ""
+			(at 0 0 0)
+			(layer "F.SilkS")
+			(hide yes)
+			(uuid "7f8429e5-4e7a-4699-9009-6ed2dcd8fff9")
+			(effects
+				(font
+					(size 1.27 1.27)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "Manufacturer Part Number" ""
+			(at 0 0 0)
+			(layer "F.SilkS")
+			(hide yes)
+			(uuid "ff329657-139e-4742-9922-002f86057f16")
+			(effects
+				(font
+					(size 1.27 1.27)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "Part Number" ""
+			(at 0 0 0)
+			(layer "F.SilkS")
+			(hide yes)
+			(uuid "9c4ed952-4b06-45df-bc5e-0bd85c9f8829")
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -10227,6 +11415,18 @@
 				)
 			)
 		)
+		(property "LCSC" "C3152012"
+			(at 0 0 0)
+			(layer "F.SilkS")
+			(hide yes)
+			(uuid "6068a923-63e8-466f-bb79-2c2ef5246e62")
+			(effects
+				(font
+					(size 1.27 1.27)
+					(thickness 0.15)
+				)
+			)
+		)
 		(property ki_fp_filters "R_*")
 		(path "/98e1aac4-af48-4762-9c2a-9b5d76c64f4f/0eb42e07-177c-4390-b9cc-b3baed5e6a38")
 		(sheetname "/GSM/")
@@ -10386,6 +11586,18 @@
 			(effects
 				(font
 					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "LCSC" "C408130"
+			(at 0 0 0)
+			(layer "F.SilkS")
+			(hide yes)
+			(uuid "8f41679a-95eb-4d99-9405-64797685f080")
+			(effects
+				(font
+					(size 1.27 1.27)
 					(thickness 0.15)
 				)
 			)
@@ -10555,6 +11767,18 @@
 				)
 			)
 		)
+		(property "LCSC" "C408130"
+			(at 0 0 0)
+			(layer "F.SilkS")
+			(hide yes)
+			(uuid "223a3ff0-9c56-497d-a133-9c5f2a85f297")
+			(effects
+				(font
+					(size 1.27 1.27)
+					(thickness 0.15)
+				)
+			)
+		)
 		(property ki_fp_filters "C_*")
 		(path "/56951be9-e7d0-42f1-a860-fb701fde1659/6dde520a-a721-48b2-84a4-72138f8a7644")
 		(sheetname "/INTERFACES/")
@@ -10682,11 +11906,35 @@
 				)
 			)
 		)
-		(property "Description" ""
+		(property "Description" "Ferrite bead"
 			(at 0 0 0)
 			(layer "F.Fab")
 			(hide yes)
 			(uuid "01c16b9a-91b7-4b30-84a4-dde81435e358")
+			(effects
+				(font
+					(size 1.27 1.27)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "LCSC" "C710389"
+			(at 0 0 0)
+			(layer "F.SilkS")
+			(hide yes)
+			(uuid "c77ed6e6-940f-45dc-9326-db87f5ba73fc")
+			(effects
+				(font
+					(size 1.27 1.27)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "Circuit Dojo PN" "FERRITE-120-100MHZ-0402"
+			(at 0 0 0)
+			(layer "F.SilkS")
+			(hide yes)
+			(uuid "1299d4a3-db52-45df-8270-b1b7ff256e52")
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -10860,6 +12108,18 @@
 				)
 			)
 		)
+		(property "LCSC" "C2827254"
+			(at 0 0 0)
+			(layer "F.SilkS")
+			(hide yes)
+			(uuid "39b75fc1-f366-4069-9ca8-a296816d1919")
+			(effects
+				(font
+					(size 1.27 1.27)
+					(thickness 0.15)
+				)
+			)
+		)
 		(property ki_fp_filters "LED* LED_SMD:* LED_THT:*")
 		(path "/56951be9-e7d0-42f1-a860-fb701fde1659/1f50b118-89fd-454f-bff8-97385c8b5375")
 		(sheetname "/INTERFACES/")
@@ -10997,6 +12257,18 @@
 			(effects
 				(font
 					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "LCSC" "C20917"
+			(at 0 0 0)
+			(layer "F.SilkS")
+			(hide yes)
+			(uuid "524ad969-8f6a-4495-8843-7941f508a3e4")
+			(effects
+				(font
+					(size 1.27 1.27)
 					(thickness 0.15)
 				)
 			)
@@ -11278,6 +12550,18 @@
 			(effects
 				(font
 					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "LCSC" "C3152038"
+			(at 0 0 0)
+			(layer "F.SilkS")
+			(hide yes)
+			(uuid "b4b8067d-c399-44b3-a853-602299eec162")
+			(effects
+				(font
+					(size 1.27 1.27)
 					(thickness 0.15)
 				)
 			)
@@ -11643,7 +12927,7 @@
 				)
 			)
 		)
-		(property "Datasheet" ""
+		(property "Datasheet" "https://jlcpcb.com/partdetail/13164-CL05A225MQ5NSNC/C12530"
 			(at 0 0 270)
 			(layer "F.Fab")
 			(hide yes)
@@ -11655,11 +12939,95 @@
 				)
 			)
 		)
-		(property "Description" ""
+		(property "Description" "Unpolarized capacitor, small symbol"
 			(at 0 0 270)
 			(layer "F.Fab")
 			(hide yes)
 			(uuid "a739e066-c352-49dc-b03c-3b92f11f6076")
+			(effects
+				(font
+					(size 1.27 1.27)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "LCSC" "C107370"
+			(at 0 0 0)
+			(layer "F.SilkS")
+			(hide yes)
+			(uuid "cb790d99-8077-4783-8f4d-d827a8991a9b")
+			(effects
+				(font
+					(size 1.27 1.27)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "Resource" ""
+			(at 0 0 0)
+			(layer "F.SilkS")
+			(hide yes)
+			(uuid "f1589719-06ac-4283-bc6c-f9786db8cd78")
+			(effects
+				(font
+					(size 1.27 1.27)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "pin1" ""
+			(at 0 0 0)
+			(layer "F.SilkS")
+			(hide yes)
+			(uuid "3a474846-16c4-44d8-bd7f-c3a39b642c1a")
+			(effects
+				(font
+					(size 1.27 1.27)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "pin2" ""
+			(at 0 0 0)
+			(layer "F.SilkS")
+			(hide yes)
+			(uuid "13634714-890a-4900-b655-5146c89648f7")
+			(effects
+				(font
+					(size 1.27 1.27)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "pin3" ""
+			(at 0 0 0)
+			(layer "F.SilkS")
+			(hide yes)
+			(uuid "c822163a-34e0-4358-86f5-88b84b4cc32f")
+			(effects
+				(font
+					(size 1.27 1.27)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "pin4" ""
+			(at 0 0 0)
+			(layer "F.SilkS")
+			(hide yes)
+			(uuid "e105e506-b85b-42cb-94fc-2f2678bc527d")
+			(effects
+				(font
+					(size 1.27 1.27)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "pin5" ""
+			(at 0 0 0)
+			(layer "F.SilkS")
+			(hide yes)
+			(uuid "4adf6e54-0990-4db8-92c6-f814d63e94dc")
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -11967,6 +13335,18 @@
 			(effects
 				(font
 					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "LCSC" "C6930062"
+			(at 0 0 0)
+			(layer "F.SilkS")
+			(hide yes)
+			(uuid "0582f015-76f3-4682-9ac9-fa7e5cac318a")
+			(effects
+				(font
+					(size 1.27 1.27)
 					(thickness 0.15)
 				)
 			)
@@ -12306,7 +13686,7 @@
 				)
 			)
 		)
-		(property "LCSC" "C86065"
+		(property "LCSC" "C54929554"
 			(at 0 0 180)
 			(unlocked yes)
 			(layer "F.Fab")
@@ -12538,7 +13918,7 @@
 				)
 			)
 		)
-		(property "LCSC" "C17168"
+		(property "LCSC" "C473473"
 			(at 0 0 180)
 			(unlocked yes)
 			(layer "F.Fab")
@@ -12766,7 +14146,7 @@
 				)
 			)
 		)
-		(property "LCSC" "C1525"
+		(property "LCSC" "C408130"
 			(at 0 0 90)
 			(unlocked yes)
 			(layer "F.Fab")
@@ -13020,7 +14400,7 @@
 				)
 			)
 		)
-		(property "LCSC" "C1525"
+		(property "LCSC" "C408130"
 			(at 0 0 90)
 			(unlocked yes)
 			(layer "F.Fab")
@@ -13226,7 +14606,7 @@
 				)
 			)
 		)
-		(property "Datasheet" ""
+		(property "Datasheet" "https://jlcpcb.com/partdetail/1877-CL05B104KO5NNNC/C1525"
 			(at 0 0 180)
 			(layer "F.Fab")
 			(hide yes)
@@ -13238,11 +14618,95 @@
 				)
 			)
 		)
-		(property "Description" ""
+		(property "Description" "Unpolarized capacitor, small symbol"
 			(at 0 0 180)
 			(layer "F.Fab")
 			(hide yes)
 			(uuid "60396f1f-dea1-4a86-96f2-37c4fd279400")
+			(effects
+				(font
+					(size 1.27 1.27)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "LCSC" "C408130"
+			(at 0 0 0)
+			(layer "F.SilkS")
+			(hide yes)
+			(uuid "cee109c8-1446-4f0e-90be-8c0f69362b34")
+			(effects
+				(font
+					(size 1.27 1.27)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "Resource" ""
+			(at 0 0 0)
+			(layer "F.SilkS")
+			(hide yes)
+			(uuid "db2d1187-85b4-4cb8-a3e7-ef60c60f5dc1")
+			(effects
+				(font
+					(size 1.27 1.27)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "pin1" ""
+			(at 0 0 0)
+			(layer "F.SilkS")
+			(hide yes)
+			(uuid "bdcc0c7b-6893-43ff-a9cd-5615ce770948")
+			(effects
+				(font
+					(size 1.27 1.27)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "pin2" ""
+			(at 0 0 0)
+			(layer "F.SilkS")
+			(hide yes)
+			(uuid "13e4326a-3fce-4cc3-bdae-775fa5cf61ae")
+			(effects
+				(font
+					(size 1.27 1.27)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "pin3" ""
+			(at 0 0 0)
+			(layer "F.SilkS")
+			(hide yes)
+			(uuid "bc2cd93a-73e4-4fe1-8372-0a98c9ad2822")
+			(effects
+				(font
+					(size 1.27 1.27)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "pin4" ""
+			(at 0 0 0)
+			(layer "F.SilkS")
+			(hide yes)
+			(uuid "91ca55dd-246c-41b6-8a78-dfa99f625a01")
+			(effects
+				(font
+					(size 1.27 1.27)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "pin5" ""
+			(at 0 0 0)
+			(layer "F.SilkS")
+			(hide yes)
+			(uuid "f326e7a0-dc3f-46d7-97a8-5b90a201a963")
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -13406,6 +14870,18 @@
 			(effects
 				(font
 					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "LCSC" "C518792"
+			(at 0 0 0)
+			(layer "F.SilkS")
+			(hide yes)
+			(uuid "68a9bda5-fb0c-4bfb-9f44-43191b9a45d5")
+			(effects
+				(font
+					(size 1.27 1.27)
 					(thickness 0.15)
 				)
 			)
@@ -13691,6 +15167,18 @@
 				)
 			)
 		)
+		(property "LCSC" "C473482"
+			(at 0 0 0)
+			(layer "F.SilkS")
+			(hide yes)
+			(uuid "6ad9e826-bb78-4901-9081-439103e0feee")
+			(effects
+				(font
+					(size 1.27 1.27)
+					(thickness 0.15)
+				)
+			)
+		)
 		(property ki_fp_filters "R_*")
 		(path "/56951be9-e7d0-42f1-a860-fb701fde1659/23804722-6e6a-4099-89c1-c4338db2d684")
 		(sheetname "/INTERFACES/")
@@ -13830,7 +15318,7 @@
 				)
 			)
 		)
-		(property "LCSC" "C1544"
+		(property "LCSC" "C301906"
 			(at 0 0 180)
 			(unlocked yes)
 			(layer "F.Fab")
@@ -14084,6 +15572,18 @@
 			(effects
 				(font
 					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "LCSC" "C2128"
+			(at 0 0 0)
+			(layer "F.SilkS")
+			(hide yes)
+			(uuid "69a6e8f9-bc14-4124-b5f7-5405c91352ca")
+			(effects
+				(font
+					(size 1.27 1.27)
 					(thickness 0.15)
 				)
 			)
@@ -14374,7 +15874,7 @@
 				)
 			)
 		)
-		(property "LCSC" "C25105"
+		(property "LCSC" "C423356"
 			(at 0 0 90)
 			(unlocked yes)
 			(layer "F.Fab")
@@ -14602,6 +16102,18 @@
 			(effects
 				(font
 					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "LCSC" "C2827254"
+			(at 0 0 0)
+			(layer "F.SilkS")
+			(hide yes)
+			(uuid "b61c74aa-d659-498b-b05a-5e84b7032639")
+			(effects
+				(font
+					(size 1.27 1.27)
 					(thickness 0.15)
 				)
 			)
@@ -15036,6 +16548,18 @@
 				)
 			)
 		)
+		(property "LCSC" "C473482"
+			(at 0 0 0)
+			(layer "F.SilkS")
+			(hide yes)
+			(uuid "8ffc4adb-3732-417c-8120-1f29dc0e2d49")
+			(effects
+				(font
+					(size 1.27 1.27)
+					(thickness 0.15)
+				)
+			)
+		)
 		(property ki_fp_filters "R_*")
 		(path "/cbcf5f36-d6bc-4a44-8f70-36ed899140c5/65c430f5-00fb-4463-bef2-22e58ea8c523")
 		(sheetname "/POWER/")
@@ -15431,6 +16955,18 @@
 				)
 			)
 		)
+		(property "LCSC" "C49653085"
+			(at 0 0 0)
+			(layer "F.SilkS")
+			(hide yes)
+			(uuid "1021899b-dd40-4747-ba7b-ea06a1970dfe")
+			(effects
+				(font
+					(size 1.27 1.27)
+					(thickness 0.15)
+				)
+			)
+		)
 		(property ki_fp_filters "R_*")
 		(path "/56951be9-e7d0-42f1-a860-fb701fde1659/5efb1076-45b5-4c04-9672-a035b0a9c0f8")
 		(sheetname "/INTERFACES/")
@@ -15568,7 +17104,7 @@
 				)
 			)
 		)
-		(property "LCSC" "C1525"
+		(property "LCSC" "C408130"
 			(at 0 0 270)
 			(unlocked yes)
 			(layer "F.Fab")
@@ -16004,7 +17540,7 @@
 				)
 			)
 		)
-		(property "Datasheet" "https://jlcpcb.com/partdetail/478910-CL05C470JB51PNC/C472454"
+		(property "Datasheet" "https://jlcpcb.com/partdetail/FH-0201CG470J500NT/C62546"
 			(at 0 0 270)
 			(layer "F.Fab")
 			(hide yes)
@@ -16028,7 +17564,7 @@
 				)
 			)
 		)
-		(property "LCSC" "C472454"
+		(property "LCSC" "C62546"
 			(at 0 0 270)
 			(unlocked yes)
 			(layer "F.Fab")
@@ -16256,6 +17792,66 @@
 				)
 			)
 		)
+		(property "LCSC" "C16780"
+			(at 0 0 0)
+			(layer "F.SilkS")
+			(hide yes)
+			(uuid "44817f75-a88a-47dc-aaf6-733f1cf9d65c")
+			(effects
+				(font
+					(size 1.27 1.27)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "Circuit Dojo PN" "CAP-47U-6.3V-0805"
+			(at 0 0 0)
+			(layer "F.SilkS")
+			(hide yes)
+			(uuid "2dc468bc-1d8c-48fb-8f4e-083a38aec6d0")
+			(effects
+				(font
+					(size 1.27 1.27)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "Voltage" ""
+			(at 0 0 0)
+			(layer "F.SilkS")
+			(hide yes)
+			(uuid "7a976ba1-8d25-43b4-8060-8fabc917b0ba")
+			(effects
+				(font
+					(size 1.27 1.27)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "Manufacturer Part Number" ""
+			(at 0 0 0)
+			(layer "F.SilkS")
+			(hide yes)
+			(uuid "bdb77ee2-98f8-401d-bc0d-f503c384d7a3")
+			(effects
+				(font
+					(size 1.27 1.27)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "Part Number" ""
+			(at 0 0 0)
+			(layer "F.SilkS")
+			(hide yes)
+			(uuid "7a4f6deb-6d13-4f6e-817a-e1bb566baa7d")
+			(effects
+				(font
+					(size 1.27 1.27)
+					(thickness 0.15)
+				)
+			)
+		)
 		(path "/98e1aac4-af48-4762-9c2a-9b5d76c64f4f/9fc8384a-918a-4e40-bcbb-e05c0067ff7f")
 		(attr smd)
 		(duplicate_pad_numbers_are_jumpers no)
@@ -16416,6 +18012,18 @@
 			(effects
 				(font
 					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "LCSC" "C408130"
+			(at 0 0 0)
+			(layer "F.SilkS")
+			(hide yes)
+			(uuid "5a1d04c1-8b60-4ea5-8309-5747c4c42471")
+			(effects
+				(font
+					(size 1.27 1.27)
 					(thickness 0.15)
 				)
 			)
@@ -16581,6 +18189,18 @@
 			(effects
 				(font
 					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "LCSC" "C2128"
+			(at 0 0 0)
+			(layer "F.SilkS")
+			(hide yes)
+			(uuid "8bd595e9-6b4d-4605-9486-3c853115c2b3")
+			(effects
+				(font
+					(size 1.27 1.27)
 					(thickness 0.15)
 				)
 			)
@@ -16884,6 +18504,18 @@
 				)
 			)
 		)
+		(property "LCSC" "C3152012"
+			(at 0 0 0)
+			(layer "F.SilkS")
+			(hide yes)
+			(uuid "56b14f1e-3a1c-4fd1-9f58-92c0bdefe910")
+			(effects
+				(font
+					(size 1.27 1.27)
+					(thickness 0.15)
+				)
+			)
+		)
 		(property ki_fp_filters "R_*")
 		(path "/56951be9-e7d0-42f1-a860-fb701fde1659/f0a5f7b6-d682-4490-a307-113ae9e84bb4")
 		(sheetname "/INTERFACES/")
@@ -17045,6 +18677,18 @@
 			(effects
 				(font
 					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "LCSC" "C304544"
+			(at 0 0 0)
+			(layer "F.SilkS")
+			(hide yes)
+			(uuid "ca45d3a5-65bf-4812-9c7b-c7e161e2c73a")
+			(effects
+				(font
+					(size 1.27 1.27)
 					(thickness 0.15)
 				)
 			)
@@ -17216,6 +18860,18 @@
 				)
 			)
 		)
+		(property "LCSC" "C2827254"
+			(at 0 0 0)
+			(layer "F.SilkS")
+			(hide yes)
+			(uuid "529e560d-b647-4b4b-a43f-4fe9d44a7624")
+			(effects
+				(font
+					(size 1.27 1.27)
+					(thickness 0.15)
+				)
+			)
+		)
 		(property ki_fp_filters "LED* LED_SMD:* LED_THT:*")
 		(path "/56951be9-e7d0-42f1-a860-fb701fde1659/19058e77-d823-41b2-b171-0e88a17eac8c")
 		(sheetname "/INTERFACES/")
@@ -17329,7 +18985,7 @@
 				)
 			)
 		)
-		(property "LCSC" "C1543"
+		(property "LCSC" "C18164584"
 			(at 0 0 180)
 			(unlocked yes)
 			(layer "F.Fab")
@@ -17559,7 +19215,7 @@
 				)
 			)
 		)
-		(property "LCSC" "C32949"
+		(property "LCSC" "C5142550"
 			(at 0 0 180)
 			(unlocked yes)
 			(layer "F.Fab")
@@ -17789,6 +19445,66 @@
 				)
 			)
 		)
+		(property "LCSC" "C23733"
+			(at 0 0 0)
+			(layer "F.SilkS")
+			(hide yes)
+			(uuid "f96cd297-e398-4caf-b316-df50311c53fc")
+			(effects
+				(font
+					(size 1.27 1.27)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "Circuit Dojo PN" "CAP-4.7U-6.3V-1-0603"
+			(at 0 0 0)
+			(layer "F.SilkS")
+			(hide yes)
+			(uuid "cc3bb3f5-6ca5-4ab9-b665-191391314e84")
+			(effects
+				(font
+					(size 1.27 1.27)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "Voltage" ""
+			(at 0 0 0)
+			(layer "F.SilkS")
+			(hide yes)
+			(uuid "12c3ae05-7669-4472-bba1-7913dbb6bb0b")
+			(effects
+				(font
+					(size 1.27 1.27)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "Manufacturer Part Number" ""
+			(at 0 0 0)
+			(layer "F.SilkS")
+			(hide yes)
+			(uuid "58f2abf1-9d36-4ef7-8f55-0ca5c0650a48")
+			(effects
+				(font
+					(size 1.27 1.27)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "Part Number" ""
+			(at 0 0 0)
+			(layer "F.SilkS")
+			(hide yes)
+			(uuid "374feb63-389c-4fe2-b25e-590e26f72da8")
+			(effects
+				(font
+					(size 1.27 1.27)
+					(thickness 0.15)
+				)
+			)
+		)
 		(path "/98e1aac4-af48-4762-9c2a-9b5d76c64f4f/8ded897d-117a-453e-a6ae-a977bd6e1756")
 		(attr smd)
 		(duplicate_pad_numbers_are_jumpers no)
@@ -17927,7 +19643,7 @@
 				)
 			)
 		)
-		(property "LCSC" "C381880"
+		(property "LCSC" "C52109780"
 			(at 0 0 90)
 			(unlocked yes)
 			(layer "F.Fab")
@@ -18188,6 +19904,18 @@
 				)
 			)
 		)
+		(property "LCSC" "C2827254"
+			(at 0 0 0)
+			(layer "F.SilkS")
+			(hide yes)
+			(uuid "0ac9e265-d2d3-483b-8951-d959efb413fa")
+			(effects
+				(font
+					(size 1.27 1.27)
+					(thickness 0.15)
+				)
+			)
+		)
 		(property ki_fp_filters "LED* LED_SMD:* LED_THT:*")
 		(path "/56951be9-e7d0-42f1-a860-fb701fde1659/c6fab8ec-b2f3-4df2-8a45-8871f048e31e")
 		(sheetname "/INTERFACES/")
@@ -18323,6 +20051,18 @@
 			(effects
 				(font
 					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "LCSC" "C15516"
+			(at 0 0 0)
+			(layer "F.SilkS")
+			(hide yes)
+			(uuid "f25e1724-5036-43cb-adf8-49cfd3f4dc87")
+			(effects
+				(font
+					(size 1.27 1.27)
 					(thickness 0.15)
 				)
 			)
@@ -18713,7 +20453,7 @@
 				)
 			)
 		)
-		(property "LCSC" "C86065"
+		(property "LCSC" "C52109761"
 			(at 0 0 180)
 			(unlocked yes)
 			(layer "F.Fab")
@@ -18967,6 +20707,18 @@
 				)
 			)
 		)
+		(property "LCSC" "C304544"
+			(at 0 0 0)
+			(layer "F.SilkS")
+			(hide yes)
+			(uuid "f54bd9d7-bc34-4cf4-ad5f-32a3cb116e62")
+			(effects
+				(font
+					(size 1.27 1.27)
+					(thickness 0.15)
+				)
+			)
+		)
 		(property ki_fp_filters "R_*")
 		(path "/56951be9-e7d0-42f1-a860-fb701fde1659/837ea4da-d358-47e1-ac9f-8ef7641bbc81")
 		(sheetname "/INTERFACES/")
@@ -19206,6 +20958,18 @@
 				)
 			)
 		)
+		(property "LCSC" "C3152043"
+			(at 0 0 0)
+			(layer "F.SilkS")
+			(hide yes)
+			(uuid "a7db7592-f5a4-40bd-a046-61fabf5b19f3")
+			(effects
+				(font
+					(size 1.27 1.27)
+					(thickness 0.15)
+				)
+			)
+		)
 		(property ki_fp_filters "R_*")
 		(path "/cbcf5f36-d6bc-4a44-8f70-36ed899140c5/a7541f58-4da8-4227-8eba-0919b8988a3d")
 		(sheetname "/POWER/")
@@ -19367,6 +21131,18 @@
 			(effects
 				(font
 					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "LCSC" "C113080"
+			(at 0 0 0)
+			(layer "F.SilkS")
+			(hide yes)
+			(uuid "87c595b3-add9-4fa0-9e65-17321c1671d1")
+			(effects
+				(font
+					(size 1.27 1.27)
 					(thickness 0.15)
 				)
 			)
@@ -19574,7 +21350,7 @@
 				)
 			)
 		)
-		(property "LCSC" "C17168"
+		(property "LCSC" "C473473"
 			(at 0 0 180)
 			(unlocked yes)
 			(layer "F.Fab")
@@ -19832,6 +21608,18 @@
 				)
 			)
 		)
+		(property "LCSC" "C2915192"
+			(at 0 0 0)
+			(layer "F.SilkS")
+			(hide yes)
+			(uuid "02143a33-122f-4d26-881f-e94f1c22a09d")
+			(effects
+				(font
+					(size 1.27 1.27)
+					(thickness 0.15)
+				)
+			)
+		)
 		(property ki_fp_filters "SW*MEC*5G*")
 		(path "/cbcf5f36-d6bc-4a44-8f70-36ed899140c5/ead83f52-460b-4af8-b469-c837f773614e")
 		(sheetname "/POWER/")
@@ -20051,7 +21839,7 @@
 				)
 			)
 		)
-		(property "LCSC" "C778764"
+		(property "LCSC" "C52109745"
 			(at 0 0 180)
 			(unlocked yes)
 			(layer "F.Fab")
@@ -20305,6 +22093,18 @@
 				)
 			)
 		)
+		(property "LCSC" "C3152038"
+			(at 0 0 0)
+			(layer "F.SilkS")
+			(hide yes)
+			(uuid "5437f76b-28f0-4a59-a937-2bba577aa3d2")
+			(effects
+				(font
+					(size 1.27 1.27)
+					(thickness 0.15)
+				)
+			)
+		)
 		(property ki_fp_filters "R_*")
 		(path "/56951be9-e7d0-42f1-a860-fb701fde1659/827863a6-98d1-41b1-8890-b84d317222fd")
 		(sheetname "/INTERFACES/")
@@ -20464,6 +22264,18 @@
 			(effects
 				(font
 					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "LCSC" "C138109"
+			(at 0 0 0)
+			(layer "F.SilkS")
+			(hide yes)
+			(uuid "5ed1cc45-fb24-4c94-9bb2-aba5689633fa")
+			(effects
+				(font
+					(size 1.27 1.27)
 					(thickness 0.15)
 				)
 			)
@@ -20653,6 +22465,18 @@
 			(effects
 				(font
 					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "LCSC" "C3152012"
+			(at 0 0 0)
+			(layer "F.SilkS")
+			(hide yes)
+			(uuid "197bd5ad-3084-45a7-a885-dbf21ebb454f")
+			(effects
+				(font
+					(size 1.27 1.27)
 					(thickness 0.15)
 				)
 			)
@@ -21122,6 +22946,18 @@
 				)
 			)
 		)
+		(property "LCSC" "C408130"
+			(at 0 0 0)
+			(layer "F.SilkS")
+			(hide yes)
+			(uuid "7fd39fd8-f3dc-4031-89ae-7ad25352c88a")
+			(effects
+				(font
+					(size 1.27 1.27)
+					(thickness 0.15)
+				)
+			)
+		)
 		(property ki_fp_filters "C_*")
 		(path "/56951be9-e7d0-42f1-a860-fb701fde1659/591e2dc9-a5e8-4e0a-b105-a1e6cb0b12cd")
 		(sheetname "/INTERFACES/")
@@ -21261,7 +23097,7 @@
 				)
 			)
 		)
-		(property "LCSC" "C1546"
+		(property "LCSC" "C62550"
 			(at 0 0 180)
 			(unlocked yes)
 			(layer "F.Fab")
@@ -21491,7 +23327,7 @@
 				)
 			)
 		)
-		(property "LCSC" "C22374861"
+		(property "LCSC" "C161416"
 			(at 0 0 270)
 			(unlocked yes)
 			(layer "F.Fab")
@@ -21745,6 +23581,18 @@
 				)
 			)
 		)
+		(property "LCSC" "C3152043"
+			(at 0 0 0)
+			(layer "F.SilkS")
+			(hide yes)
+			(uuid "0ef734fd-fe7d-4329-bca1-e963a810e27f")
+			(effects
+				(font
+					(size 1.27 1.27)
+					(thickness 0.15)
+				)
+			)
+		)
 		(property ki_fp_filters "R_*")
 		(path "/cbcf5f36-d6bc-4a44-8f70-36ed899140c5/31ee0829-5801-4517-8d3a-dcbdc54e86a4")
 		(sheetname "/POWER/")
@@ -21877,6 +23725,66 @@
 			(layer "F.Fab")
 			(hide yes)
 			(uuid "18b7dcc9-35ed-4221-8eef-5c6d4bca74c1")
+			(effects
+				(font
+					(size 1.27 1.27)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "LCSC" "C15525"
+			(at 0 0 0)
+			(layer "F.SilkS")
+			(hide yes)
+			(uuid "1a23fa7c-732a-48ad-b15d-f39695e39e84")
+			(effects
+				(font
+					(size 1.27 1.27)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "Voltage" ""
+			(at 0 0 0)
+			(layer "F.SilkS")
+			(hide yes)
+			(uuid "0b67a1f9-e362-4018-ab77-a7130e58718b")
+			(effects
+				(font
+					(size 1.27 1.27)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "Manufacturer Part Number" ""
+			(at 0 0 0)
+			(layer "F.SilkS")
+			(hide yes)
+			(uuid "465e76df-c895-4bac-bf31-4e4b3ab4754b")
+			(effects
+				(font
+					(size 1.27 1.27)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "Part Number" ""
+			(at 0 0 0)
+			(layer "F.SilkS")
+			(hide yes)
+			(uuid "ab29688f-99a9-4b03-ba09-74d17dc8e5ed")
+			(effects
+				(font
+					(size 1.27 1.27)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "Circuit Dojo PN" ""
+			(at 0 0 0)
+			(layer "F.SilkS")
+			(hide yes)
+			(uuid "23735444-c881-428a-92e0-38c3162af282")
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -22048,6 +23956,18 @@
 				)
 			)
 		)
+		(property "LCSC" "C49653085"
+			(at 0 0 0)
+			(layer "F.SilkS")
+			(hide yes)
+			(uuid "192794d8-fbb0-45d9-928c-d700c883fcd5")
+			(effects
+				(font
+					(size 1.27 1.27)
+					(thickness 0.15)
+				)
+			)
+		)
 		(property ki_fp_filters "R_*")
 		(path "/56951be9-e7d0-42f1-a860-fb701fde1659/2b216a2b-5acd-4122-84c6-14fa4dbcddd0")
 		(sheetname "/INTERFACES/")
@@ -22185,7 +24105,7 @@
 				)
 			)
 		)
-		(property "LCSC" "C381880"
+		(property "LCSC" "C52109780"
 			(at 0 0 270)
 			(unlocked yes)
 			(layer "F.Fab")
@@ -22532,7 +24452,7 @@
 				)
 			)
 		)
-		(property "Datasheet" ""
+		(property "Datasheet" "https://jlcpcb.com/partdetail/TDK-MLZ1608N100LT000/C194437"
 			(at 0 0 0)
 			(layer "F.Fab")
 			(hide yes)
@@ -22544,11 +24464,95 @@
 				)
 			)
 		)
-		(property "Description" ""
+		(property "Description" "Inductor"
 			(at 0 0 0)
 			(layer "F.Fab")
 			(hide yes)
 			(uuid "30af19bb-2edd-4cb4-ba92-c3b9120aed78")
+			(effects
+				(font
+					(size 1.27 1.27)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "LCSC" "C194437"
+			(at 0 0 0)
+			(layer "F.SilkS")
+			(hide yes)
+			(uuid "d1ebc0d6-5cce-45e6-805d-281950d31131")
+			(effects
+				(font
+					(size 1.27 1.27)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "Resource" ""
+			(at 0 0 0)
+			(layer "F.SilkS")
+			(hide yes)
+			(uuid "c7fecdb0-27f1-402b-b830-99202c8b25b4")
+			(effects
+				(font
+					(size 1.27 1.27)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "pin1" ""
+			(at 0 0 0)
+			(layer "F.SilkS")
+			(hide yes)
+			(uuid "8041df3c-be2c-4e82-b499-0f52d4617e07")
+			(effects
+				(font
+					(size 1.27 1.27)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "pin2" ""
+			(at 0 0 0)
+			(layer "F.SilkS")
+			(hide yes)
+			(uuid "5fa3abc8-742a-419f-bbf5-76e6aac8ac60")
+			(effects
+				(font
+					(size 1.27 1.27)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "pin3" ""
+			(at 0 0 0)
+			(layer "F.SilkS")
+			(hide yes)
+			(uuid "67b7b0e8-bbe9-4bb0-9a58-a0530257587d")
+			(effects
+				(font
+					(size 1.27 1.27)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "pin4" ""
+			(at 0 0 0)
+			(layer "F.SilkS")
+			(hide yes)
+			(uuid "e662a683-9212-4420-a0da-26a46a416446")
+			(effects
+				(font
+					(size 1.27 1.27)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "pin5" ""
+			(at 0 0 0)
+			(layer "F.SilkS")
+			(hide yes)
+			(uuid "c5a3c0ab-c57d-4255-8b08-55fc8969fb2f")
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -22694,7 +24698,7 @@
 				)
 			)
 		)
-		(property "LCSC" "C32949"
+		(property "LCSC" "C387913"
 			(at 0 0 270)
 			(unlocked yes)
 			(layer "F.Fab")
@@ -22910,11 +24914,47 @@
 				)
 			)
 		)
-		(property "Description" ""
+		(property "Description" "Unpolarized capacitor"
 			(at 0 0 270)
 			(layer "F.Fab")
 			(hide yes)
 			(uuid "d42c6c20-91e5-481e-8fbc-c3ef92453275")
+			(effects
+				(font
+					(size 1.27 1.27)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "LCSC" "C16780"
+			(at 0 0 0)
+			(layer "F.SilkS")
+			(hide yes)
+			(uuid "322d4a72-16bf-4f8d-93bf-4f5dc872cbeb")
+			(effects
+				(font
+					(size 1.27 1.27)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "MPN" "810-CGA2B3X7R1H104KB"
+			(at 0 0 0)
+			(layer "F.SilkS")
+			(hide yes)
+			(uuid "e4e898fa-78f5-4112-be1d-c2e99505323e")
+			(effects
+				(font
+					(size 1.27 1.27)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "PN" "810-CGA2B3X7R1H104KB"
+			(at 0 0 0)
+			(layer "F.SilkS")
+			(hide yes)
+			(uuid "a25f4559-5a93-43fc-a612-404d4cb3c56b")
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -23445,6 +25485,18 @@
 				)
 			)
 		)
+		(property "LCSC" "C408130"
+			(at 0 0 0)
+			(layer "F.SilkS")
+			(hide yes)
+			(uuid "b40d0e32-9196-4c93-a8f3-4ec650782d71")
+			(effects
+				(font
+					(size 1.27 1.27)
+					(thickness 0.15)
+				)
+			)
+		)
 		(property ki_fp_filters "C_*")
 		(path "/98e1aac4-af48-4762-9c2a-9b5d76c64f4f/f71c445c-c28d-4f63-a42c-708e958e67db")
 		(sheetname "/GSM/")
@@ -23632,6 +25684,18 @@
 			(effects
 				(font
 					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "LCSC" "C3152043"
+			(at 0 0 0)
+			(layer "F.SilkS")
+			(hide yes)
+			(uuid "6e2c0037-d140-4fd0-a941-cc4b314d28ca")
+			(effects
+				(font
+					(size 1.27 1.27)
 					(thickness 0.15)
 				)
 			)
@@ -23975,6 +26039,18 @@
 				)
 			)
 		)
+		(property "LCSC" "C3152038"
+			(at 0 0 0)
+			(layer "F.SilkS")
+			(hide yes)
+			(uuid "4a2d07aa-3e19-4421-b4d0-1d08ebbf26ce")
+			(effects
+				(font
+					(size 1.27 1.27)
+					(thickness 0.15)
+				)
+			)
+		)
 		(property ki_fp_filters "R_*")
 		(path "/98e1aac4-af48-4762-9c2a-9b5d76c64f4f/e9553f34-0240-4e75-9e9f-06971aac0416")
 		(sheetname "/GSM/")
@@ -24140,6 +26216,18 @@
 				)
 			)
 		)
+		(property "LCSC" "C49653085"
+			(at 0 0 0)
+			(layer "F.SilkS")
+			(hide yes)
+			(uuid "2df211c8-57f1-4845-a2da-2d7da4238595")
+			(effects
+				(font
+					(size 1.27 1.27)
+					(thickness 0.15)
+				)
+			)
+		)
 		(property ki_fp_filters "R_*")
 		(path "/56951be9-e7d0-42f1-a860-fb701fde1659/8fbb814c-b107-44be-bd7f-01a6921164c5")
 		(sheetname "/INTERFACES/")
@@ -24301,6 +26389,18 @@
 			(effects
 				(font
 					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "LCSC" "C20917"
+			(at 0 0 0)
+			(layer "F.SilkS")
+			(hide yes)
+			(uuid "c2846478-b1d3-4d3b-b406-9b6a2e730ad7")
+			(effects
+				(font
+					(size 1.27 1.27)
 					(thickness 0.15)
 				)
 			)
@@ -24586,6 +26686,18 @@
 				)
 			)
 		)
+		(property "LCSC" "C384825"
+			(at 0 0 0)
+			(layer "F.SilkS")
+			(hide yes)
+			(uuid "42a5a2ec-7acb-4be5-8e8a-053aac56bca0")
+			(effects
+				(font
+					(size 1.27 1.27)
+					(thickness 0.15)
+				)
+			)
+		)
 		(property ki_fp_filters "C_*")
 		(path "/56951be9-e7d0-42f1-a860-fb701fde1659/bdfb4265-b677-4a53-a4b3-0e0ceb2c0531")
 		(sheetname "/INTERFACES/")
@@ -24717,6 +26829,18 @@
 			(layer "F.Fab")
 			(hide yes)
 			(uuid "a8153bf0-1a98-4ada-af9f-1874f6f4410e")
+			(effects
+				(font
+					(size 1.27 1.27)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "LCSC" "C910544"
+			(at 0 0 0)
+			(layer "F.SilkS")
+			(hide yes)
+			(uuid "2ebd5f71-e9b2-4a2d-a8fa-10472ea3fabe")
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -25338,6 +27462,18 @@
 				)
 			)
 		)
+		(property "LCSC" "C2827254"
+			(at 0 0 0)
+			(layer "F.SilkS")
+			(hide yes)
+			(uuid "651b9daf-532e-41ee-a97e-281f0cdc02a5")
+			(effects
+				(font
+					(size 1.27 1.27)
+					(thickness 0.15)
+				)
+			)
+		)
 		(property ki_fp_filters "LED* LED_SMD:* LED_THT:*")
 		(path "/56951be9-e7d0-42f1-a860-fb701fde1659/e179d4dd-e3da-4c09-91d0-2494fc6830db")
 		(sheetname "/INTERFACES/")
@@ -25451,7 +27587,7 @@
 				)
 			)
 		)
-		(property "LCSC" "C86288"
+		(property "LCSC" "C285092"
 			(at 0 0 180)
 			(unlocked yes)
 			(layer "F.Fab")
@@ -25894,6 +28030,54 @@
 				)
 			)
 		)
+		(property "Circuit Dojo PN" "CAP-15P-50V-0402"
+			(at 0 0 0)
+			(layer "F.SilkS")
+			(hide yes)
+			(uuid "e739cba1-ab9c-44ca-a868-67269af6459b")
+			(effects
+				(font
+					(size 1.27 1.27)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "Voltage" ""
+			(at 0 0 0)
+			(layer "F.SilkS")
+			(hide yes)
+			(uuid "9522dd65-6475-4abd-a1b6-392c26cbab39")
+			(effects
+				(font
+					(size 1.27 1.27)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "Manufacturer Part Number" ""
+			(at 0 0 0)
+			(layer "F.SilkS")
+			(hide yes)
+			(uuid "77df46cc-bead-46aa-9e25-486292707122")
+			(effects
+				(font
+					(size 1.27 1.27)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "Part Number" ""
+			(at 0 0 0)
+			(layer "F.SilkS")
+			(hide yes)
+			(uuid "bb648097-04b9-4af1-b182-cdce02da3242")
+			(effects
+				(font
+					(size 1.27 1.27)
+					(thickness 0.15)
+				)
+			)
+		)
 		(path "/98e1aac4-af48-4762-9c2a-9b5d76c64f4f/1e1983b2-936a-4996-986e-5407781053bc")
 		(attr smd dnp)
 		(duplicate_pad_numbers_are_jumpers no)
@@ -26026,7 +28210,7 @@
 				)
 			)
 		)
-		(property "LCSC" "C25076"
+		(property "LCSC" "C3152013"
 			(at 0 0 180)
 			(unlocked yes)
 			(layer "F.Fab")
@@ -26254,7 +28438,7 @@
 				)
 			)
 		)
-		(property "LCSC" "C98003"
+		(property "LCSC" "C52109772"
 			(at 0 0 90)
 			(unlocked yes)
 			(layer "F.Fab")
@@ -26740,6 +28924,18 @@
 				)
 			)
 		)
+		(property "LCSC" "C142017"
+			(at 0 0 0)
+			(layer "F.SilkS")
+			(hide yes)
+			(uuid "bd977e18-ecdc-4173-bcd5-c960c7eb2fbf")
+			(effects
+				(font
+					(size 1.27 1.27)
+					(thickness 0.15)
+				)
+			)
+		)
 		(property ki_fp_filters "R_*")
 		(path "/cbcf5f36-d6bc-4a44-8f70-36ed899140c5/3142c19d-7a5f-486d-859d-a5ac985a278e")
 		(sheetname "/POWER/")
@@ -26866,11 +29062,47 @@
 				)
 			)
 		)
-		(property "Description" ""
+		(property "Description" "Unpolarized capacitor"
 			(at 0 0 0)
 			(layer "F.Fab")
 			(hide yes)
 			(uuid "43be3c95-abd8-4499-8c7a-08e844406a84")
+			(effects
+				(font
+					(size 1.27 1.27)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "LCSC" "C19702"
+			(at 0 0 0)
+			(layer "F.SilkS")
+			(hide yes)
+			(uuid "8a5cedf0-dd47-4793-a79c-dc69b6c41458")
+			(effects
+				(font
+					(size 1.27 1.27)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "MPN" "810-CGA2B3X7R1H104KB"
+			(at 0 0 0)
+			(layer "F.SilkS")
+			(hide yes)
+			(uuid "f26af6dd-fd74-4532-a68d-65452a9d93de")
+			(effects
+				(font
+					(size 1.27 1.27)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "PN" "810-CGA2B3X7R1H104KB"
+			(at 0 0 0)
+			(layer "F.SilkS")
+			(hide yes)
+			(uuid "c955ed56-d2a1-4845-8d69-7652d8e90648")
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -27030,6 +29262,18 @@
 			(effects
 				(font
 					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "LCSC" "C2128"
+			(at 0 0 0)
+			(layer "F.SilkS")
+			(hide yes)
+			(uuid "6b0648be-6b73-44f3-b70b-afb52f03be3b")
+			(effects
+				(font
+					(size 1.27 1.27)
 					(thickness 0.15)
 				)
 			)
@@ -27359,6 +29603,18 @@
 				)
 			)
 		)
+		(property "LCSC" "C3152043"
+			(at 0 0 0)
+			(layer "F.SilkS")
+			(hide yes)
+			(uuid "d1029b1c-7559-4fd0-bb52-7625fcc21edc")
+			(effects
+				(font
+					(size 1.27 1.27)
+					(thickness 0.15)
+				)
+			)
+		)
 		(property ki_fp_filters "R_*")
 		(path "/98e1aac4-af48-4762-9c2a-9b5d76c64f4f/3fa4c493-96e6-44c3-9d0a-18d833efb556")
 		(sheetname "/GSM/")
@@ -27498,7 +29754,7 @@
 				)
 			)
 		)
-		(property "LCSC" "C17168"
+		(property "LCSC" "C473473"
 			(at 0 0 270)
 			(unlocked yes)
 			(layer "F.Fab")
@@ -27728,7 +29984,7 @@
 				)
 			)
 		)
-		(property "LCSC" "C32949"
+		(property "LCSC" "C5142550"
 			(at 0 0 0)
 			(unlocked yes)
 			(layer "F.Fab")
@@ -27958,7 +30214,7 @@
 				)
 			)
 		)
-		(property "LCSC" "C25076"
+		(property "LCSC" "C3152013"
 			(at 0 0 180)
 			(unlocked yes)
 			(layer "F.Fab")
@@ -28383,6 +30639,18 @@
 			(effects
 				(font
 					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "LCSC" "C2827254"
+			(at 0 0 0)
+			(layer "F.SilkS")
+			(hide yes)
+			(uuid "610bef36-c072-4d07-9450-eef05b9f9d3f")
+			(effects
+				(font
+					(size 1.27 1.27)
 					(thickness 0.15)
 				)
 			)
@@ -28818,6 +31086,18 @@
 				)
 			)
 		)
+		(property "LCSC" "C57668"
+			(at 0 0 0)
+			(layer "F.SilkS")
+			(hide yes)
+			(uuid "a93af5ba-a110-40eb-90f2-aeef5c49ef12")
+			(effects
+				(font
+					(size 1.27 1.27)
+					(thickness 0.15)
+				)
+			)
+		)
 		(property ki_fp_filters "SOT?23*")
 		(path "/56951be9-e7d0-42f1-a860-fb701fde1659/c861a469-a01d-4b23-9e06-3a62095e11bb")
 		(sheetname "/INTERFACES/")
@@ -29160,7 +31440,7 @@
 				)
 			)
 		)
-		(property "Datasheet" ""
+		(property "Datasheet" "https://jlcpcb.com/partdetail/microgate-MGFL1608F150MTLF/C486329"
 			(at 0 0 90)
 			(layer "F.Fab")
 			(hide yes)
@@ -29172,11 +31452,95 @@
 				)
 			)
 		)
-		(property "Description" ""
+		(property "Description" "Inductor, small symbol"
 			(at 0 0 90)
 			(layer "F.Fab")
 			(hide yes)
 			(uuid "0b500f38-5d9f-465a-92e1-9dbd728a290c")
+			(effects
+				(font
+					(size 1.27 1.27)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "LCSC" "C486329"
+			(at 0 0 0)
+			(layer "F.SilkS")
+			(hide yes)
+			(uuid "2b96b4b4-0e4f-4c15-ba93-8c4ae2e5bbd1")
+			(effects
+				(font
+					(size 1.27 1.27)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "Resource" ""
+			(at 0 0 0)
+			(layer "F.SilkS")
+			(hide yes)
+			(uuid "e9d8ea24-b662-4be9-853e-255c4f1b056a")
+			(effects
+				(font
+					(size 1.27 1.27)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "pin1" ""
+			(at 0 0 0)
+			(layer "F.SilkS")
+			(hide yes)
+			(uuid "25a3d842-5554-49b8-afd1-da776d7e1646")
+			(effects
+				(font
+					(size 1.27 1.27)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "pin2" ""
+			(at 0 0 0)
+			(layer "F.SilkS")
+			(hide yes)
+			(uuid "62f04138-e041-4775-b119-aefe2e79da90")
+			(effects
+				(font
+					(size 1.27 1.27)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "pin3" ""
+			(at 0 0 0)
+			(layer "F.SilkS")
+			(hide yes)
+			(uuid "a504053f-e0b0-4faf-8416-82190784f5e5")
+			(effects
+				(font
+					(size 1.27 1.27)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "pin4" ""
+			(at 0 0 0)
+			(layer "F.SilkS")
+			(hide yes)
+			(uuid "25fea17d-5289-4d7a-a698-1d633f27161d")
+			(effects
+				(font
+					(size 1.27 1.27)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "pin5" ""
+			(at 0 0 0)
+			(layer "F.SilkS")
+			(hide yes)
+			(uuid "28680003-007c-4bfb-8feb-74da5b6843d1")
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -29453,6 +31817,18 @@
 			(effects
 				(font
 					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "LCSC" "C3152012"
+			(at 0 0 0)
+			(layer "F.SilkS")
+			(hide yes)
+			(uuid "258f000b-be12-4928-ae31-65491a286860")
+			(effects
+				(font
+					(size 1.27 1.27)
 					(thickness 0.15)
 				)
 			)
@@ -29787,7 +32163,7 @@
 				)
 			)
 		)
-		(property "Datasheet" ""
+		(property "Datasheet" "https://jlcpcb.com/partdetail/13164-CL05A225MQ5NSNC/C12530"
 			(at 0 0 90)
 			(layer "F.Fab")
 			(hide yes)
@@ -29799,11 +32175,95 @@
 				)
 			)
 		)
-		(property "Description" ""
+		(property "Description" "Unpolarized capacitor, small symbol"
 			(at 0 0 90)
 			(layer "F.Fab")
 			(hide yes)
 			(uuid "f2eb6877-7614-4e05-a06d-31bc8740d34b")
+			(effects
+				(font
+					(size 1.27 1.27)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "LCSC" "C23733"
+			(at 0 0 0)
+			(layer "F.SilkS")
+			(hide yes)
+			(uuid "02718a30-77a2-491b-95cf-41bab20835ad")
+			(effects
+				(font
+					(size 1.27 1.27)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "Resource" ""
+			(at 0 0 0)
+			(layer "F.SilkS")
+			(hide yes)
+			(uuid "9ed6ab47-7eff-47f2-b95c-a8f9e9d57e3b")
+			(effects
+				(font
+					(size 1.27 1.27)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "pin1" ""
+			(at 0 0 0)
+			(layer "F.SilkS")
+			(hide yes)
+			(uuid "9edc261b-ecf9-45ce-9ce5-c5666656579e")
+			(effects
+				(font
+					(size 1.27 1.27)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "pin2" ""
+			(at 0 0 0)
+			(layer "F.SilkS")
+			(hide yes)
+			(uuid "49e9427a-afa7-49b1-9635-452f984e1e96")
+			(effects
+				(font
+					(size 1.27 1.27)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "pin3" ""
+			(at 0 0 0)
+			(layer "F.SilkS")
+			(hide yes)
+			(uuid "4c42bae7-a075-4603-8d96-bedcd3f7c3b6")
+			(effects
+				(font
+					(size 1.27 1.27)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "pin4" ""
+			(at 0 0 0)
+			(layer "F.SilkS")
+			(hide yes)
+			(uuid "780bb23e-c876-447d-ad9b-12b9f53aa0ef")
+			(effects
+				(font
+					(size 1.27 1.27)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "pin5" ""
+			(at 0 0 0)
+			(layer "F.SilkS")
+			(hide yes)
+			(uuid "b7568630-872f-410f-9bed-17a10a978249")
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -29949,7 +32409,7 @@
 				)
 			)
 		)
-		(property "LCSC" "C161321"
+		(property "LCSC" "C301911"
 			(at 0 0 180)
 			(unlocked yes)
 			(layer "F.Fab")
@@ -30179,6 +32639,66 @@
 				)
 			)
 		)
+		(property "LCSC" "C408130"
+			(at 0 0 0)
+			(layer "F.SilkS")
+			(hide yes)
+			(uuid "6bc9378e-3f38-4dbe-b721-53f947b28a2e")
+			(effects
+				(font
+					(size 1.27 1.27)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "Circuit Dojo PN" "CAP-0.1U-50V-0402"
+			(at 0 0 0)
+			(layer "F.SilkS")
+			(hide yes)
+			(uuid "dbf0c046-a578-49d7-805e-6357c02c10d7")
+			(effects
+				(font
+					(size 1.27 1.27)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "Voltage" ""
+			(at 0 0 0)
+			(layer "F.SilkS")
+			(hide yes)
+			(uuid "a9c29d93-120e-47e7-875e-ef04a426c835")
+			(effects
+				(font
+					(size 1.27 1.27)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "Manufacturer Part Number" ""
+			(at 0 0 0)
+			(layer "F.SilkS")
+			(hide yes)
+			(uuid "013b62cd-2a5f-4234-ad33-b2f93a6e4e17")
+			(effects
+				(font
+					(size 1.27 1.27)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "Part Number" ""
+			(at 0 0 0)
+			(layer "F.SilkS")
+			(hide yes)
+			(uuid "6910c44e-0381-41d3-b717-6c61f658724d")
+			(effects
+				(font
+					(size 1.27 1.27)
+					(thickness 0.15)
+				)
+			)
+		)
 		(path "/98e1aac4-af48-4762-9c2a-9b5d76c64f4f/4284fc87-6a2b-439b-adeb-f40419db292f")
 		(attr smd)
 		(duplicate_pad_numbers_are_jumpers no)
@@ -30287,7 +32807,7 @@
 				)
 			)
 		)
-		(property "Datasheet" ""
+		(property "Datasheet" "https://jlcpcb.com/partdetail/Sunlord-SDCL1005C47NJTDF/C27151"
 			(at 0 0 90)
 			(layer "F.Fab")
 			(hide yes)
@@ -30299,11 +32819,95 @@
 				)
 			)
 		)
-		(property "Description" ""
+		(property "Description" "Inductor, small symbol"
 			(at 0 0 90)
 			(layer "F.Fab")
 			(hide yes)
 			(uuid "1746572f-1f56-475f-b951-5ace005e7a0c")
+			(effects
+				(font
+					(size 1.27 1.27)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "LCSC" "C192855"
+			(at 0 0 0)
+			(layer "F.SilkS")
+			(hide yes)
+			(uuid "5bf60670-7047-4ff8-ae96-db27fd6870f0")
+			(effects
+				(font
+					(size 1.27 1.27)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "Resource" ""
+			(at 0 0 0)
+			(layer "F.SilkS")
+			(hide yes)
+			(uuid "1e61106c-e828-4331-8e7d-8ebc1f49bbb8")
+			(effects
+				(font
+					(size 1.27 1.27)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "pin1" ""
+			(at 0 0 0)
+			(layer "F.SilkS")
+			(hide yes)
+			(uuid "42f09cbb-2d30-4e72-9974-72903a1ff3e0")
+			(effects
+				(font
+					(size 1.27 1.27)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "pin2" ""
+			(at 0 0 0)
+			(layer "F.SilkS")
+			(hide yes)
+			(uuid "f68367a3-4abd-4d27-b7d2-7f6daa6aa33d")
+			(effects
+				(font
+					(size 1.27 1.27)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "pin3" ""
+			(at 0 0 0)
+			(layer "F.SilkS")
+			(hide yes)
+			(uuid "75fefccb-f812-416d-96cc-d15c7cd37ba6")
+			(effects
+				(font
+					(size 1.27 1.27)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "pin4" ""
+			(at 0 0 0)
+			(layer "F.SilkS")
+			(hide yes)
+			(uuid "5249a256-5c98-438a-a628-c0ffa3b0cf89")
+			(effects
+				(font
+					(size 1.27 1.27)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "pin5" ""
+			(at 0 0 0)
+			(layer "F.SilkS")
+			(hide yes)
+			(uuid "2eb10b1f-da04-416f-8967-8186106c6796")
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -30501,6 +33105,18 @@
 				)
 			)
 		)
+		(property "LCSC" "C408130"
+			(at 0 0 0)
+			(layer "F.SilkS")
+			(hide yes)
+			(uuid "7f27b548-66b2-4a0d-b9fc-6afcee2b8bcf")
+			(effects
+				(font
+					(size 1.27 1.27)
+					(thickness 0.15)
+				)
+			)
+		)
 		(property ki_fp_filters "C_*")
 		(path "/98e1aac4-af48-4762-9c2a-9b5d76c64f4f/41bbcb1f-31de-4a3e-a00c-b6ccaf890189")
 		(sheetname "/GSM/")
@@ -30627,11 +33243,47 @@
 				)
 			)
 		)
-		(property "Description" ""
+		(property "Description" "Polarized capacitor"
 			(at 0 0 0)
 			(layer "F.Fab")
 			(hide yes)
 			(uuid "da1d7816-7235-42b2-8a99-5465b6a0753a")
+			(effects
+				(font
+					(size 1.27 1.27)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "LCSC" "C45783"
+			(at 0 0 0)
+			(layer "F.SilkS")
+			(hide yes)
+			(uuid "f2dca3ee-d259-4c5c-8530-6750b0aa432a")
+			(effects
+				(font
+					(size 1.27 1.27)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "MPN" "581-TAJB106K010SNJ"
+			(at 0 0 0)
+			(layer "F.SilkS")
+			(hide yes)
+			(uuid "985e6d50-a9c9-49c7-9d86-a51868ecad1e")
+			(effects
+				(font
+					(size 1.27 1.27)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "PN" "581-TAJB106K010SNJ"
+			(at 0 0 0)
+			(layer "F.SilkS")
+			(hide yes)
+			(uuid "08338ada-a304-4a4f-ac7c-432d9ecebd08")
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -31112,6 +33764,18 @@
 			(layer "F.Fab")
 			(hide yes)
 			(uuid "87562e76-c288-4f88-80b3-217f9e7e93ae")
+			(effects
+				(font
+					(size 1.27 1.27)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "LCSC" "C54313"
+			(at 0 0 0)
+			(layer "F.SilkS")
+			(hide yes)
+			(uuid "a6870f40-ec14-42f3-9e5c-9b7480386f5f")
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -32055,7 +34719,7 @@
 				)
 			)
 		)
-		(property "LCSC" "C48346"
+		(property "LCSC" "C1853504"
 			(at 0 0 0)
 			(unlocked yes)
 			(layer "F.Fab")
@@ -32307,6 +34971,18 @@
 			(effects
 				(font
 					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "LCSC" "C22363750"
+			(at 0 0 0)
+			(layer "F.SilkS")
+			(hide yes)
+			(uuid "961e0afd-67e7-412d-a314-a0909f692bf5")
+			(effects
+				(font
+					(size 1.27 1.27)
 					(thickness 0.15)
 				)
 			)
@@ -32592,6 +35268,18 @@
 				)
 			)
 		)
+		(property "LCSC" "C473538"
+			(at 0 0 0)
+			(layer "F.SilkS")
+			(hide yes)
+			(uuid "973025e2-f1e7-478c-9ee4-0b196f8ac77c")
+			(effects
+				(font
+					(size 1.27 1.27)
+					(thickness 0.15)
+				)
+			)
+		)
 		(property ki_fp_filters "R_*")
 		(path "/cbcf5f36-d6bc-4a44-8f70-36ed899140c5/d236d70a-ed2c-4bc0-b3f3-f2baadd8e3f8")
 		(sheetname "/POWER/")
@@ -32757,6 +35445,18 @@
 				)
 			)
 		)
+		(property "LCSC" "C49653085"
+			(at 0 0 0)
+			(layer "F.SilkS")
+			(hide yes)
+			(uuid "6445e738-8754-4803-95c0-3c7249e0e7ba")
+			(effects
+				(font
+					(size 1.27 1.27)
+					(thickness 0.15)
+				)
+			)
+		)
 		(property ki_fp_filters "R_*")
 		(path "/56951be9-e7d0-42f1-a860-fb701fde1659/f3a99414-24be-47bd-b7f0-b4f13171cc4e")
 		(sheetname "/INTERFACES/")
@@ -32882,12 +35582,36 @@
 				)
 			)
 		)
-		(property "Description" ""
+		(property "Description" "coaxial connector (BNC, SMA, SMB, SMC, Cinch/RCA, LEMO, ...)"
 			(at 0 0 180)
 			(unlocked yes)
 			(layer "F.Fab")
 			(hide yes)
 			(uuid "b5eba2d7-cc04-4e04-8a49-92673ee8ebcb")
+			(effects
+				(font
+					(size 1.27 1.27)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "LCSC" "C88374"
+			(at 0 0 0)
+			(layer "F.SilkS")
+			(hide yes)
+			(uuid "cd0ea944-d819-41b6-bcac-dcd2c0029b98")
+			(effects
+				(font
+					(size 1.27 1.27)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "Circuit Dojo PN" "CON-CONMHF1-SMD-G-T"
+			(at 0 0 0)
+			(layer "F.SilkS")
+			(hide yes)
+			(uuid "94eb45b1-91d0-49ee-996c-4e4f1f32c1ab")
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -33436,6 +36160,18 @@
 				)
 			)
 		)
+		(property "LCSC" "C49653085"
+			(at 0 0 0)
+			(layer "F.SilkS")
+			(hide yes)
+			(uuid "bd2cd611-01d3-4f93-bf20-502662c5ef01")
+			(effects
+				(font
+					(size 1.27 1.27)
+					(thickness 0.15)
+				)
+			)
+		)
 		(property ki_fp_filters "R_*")
 		(path "/56951be9-e7d0-42f1-a860-fb701fde1659/7ed0be9c-a15a-4f3b-9276-d0653a4850c2")
 		(sheetname "/INTERFACES/")
@@ -33791,11 +36527,47 @@
 				)
 			)
 		)
-		(property "Description" ""
+		(property "Description" "Unpolarized capacitor"
 			(at 0 0 90)
 			(layer "F.Fab")
 			(hide yes)
 			(uuid "bfc38512-c19d-4838-8094-8bd6dd23533d")
+			(effects
+				(font
+					(size 1.27 1.27)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "LCSC" "C19702"
+			(at 0 0 0)
+			(layer "F.SilkS")
+			(hide yes)
+			(uuid "e49d4947-2c66-4df3-bfbc-64c770f13353")
+			(effects
+				(font
+					(size 1.27 1.27)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "MPN" "810-CGA2B3X7R1H104KB"
+			(at 0 0 0)
+			(layer "F.SilkS")
+			(hide yes)
+			(uuid "e87dd0df-36a9-4eea-ad69-b791d5b7f00e")
+			(effects
+				(font
+					(size 1.27 1.27)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "PN" "810-CGA2B3X7R1H104KB"
+			(at 0 0 0)
+			(layer "F.SilkS")
+			(hide yes)
+			(uuid "7a85e74f-d6c7-42e5-bd2a-4c22ea79595e")
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -33947,6 +36719,18 @@
 			(effects
 				(font
 					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "LCSC" "C42236596"
+			(at 0 0 0)
+			(layer "F.SilkS")
+			(hide yes)
+			(uuid "50e5f859-30ae-45ad-805c-ad9d44c3030f")
+			(effects
+				(font
+					(size 1.27 1.27)
 					(thickness 0.15)
 				)
 			)
@@ -37972,6 +40756,18 @@
 				)
 			)
 		)
+		(property "LCSC" "C3152012"
+			(at 0 0 0)
+			(layer "F.SilkS")
+			(hide yes)
+			(uuid "1ac542e9-fe1d-4a5c-b614-72a13c8bc095")
+			(effects
+				(font
+					(size 1.27 1.27)
+					(thickness 0.15)
+				)
+			)
+		)
 		(property ki_fp_filters "R_*")
 		(path "/56951be9-e7d0-42f1-a860-fb701fde1659/0ced367e-e65e-4e89-ad82-001ea406f326")
 		(sheetname "/INTERFACES/")
@@ -38109,7 +40905,7 @@
 				)
 			)
 		)
-		(property "LCSC" "C17168"
+		(property "LCSC" "C473473"
 			(at 0 0 270)
 			(unlocked yes)
 			(layer "F.Fab")
@@ -39266,7 +42062,7 @@
 				)
 			)
 		)
-		(property "LCSC" "C82219"
+		(property "LCSC" "C301920"
 			(at 0 0 90)
 			(unlocked yes)
 			(layer "F.Fab")
@@ -39518,6 +42314,18 @@
 			(effects
 				(font
 					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "LCSC" "C49653085"
+			(at 0 0 0)
+			(layer "F.SilkS")
+			(hide yes)
+			(uuid "372ce5a9-b07c-444b-a782-fafe3fa20ed5")
+			(effects
+				(font
+					(size 1.27 1.27)
 					(thickness 0.15)
 				)
 			)
@@ -41068,7 +43876,7 @@
 				)
 			)
 		)
-		(property "LCSC" "C1523"
+		(property "LCSC" "C66942"
 			(at 0 0 0)
 			(unlocked yes)
 			(layer "F.Fab")
@@ -41389,6 +44197,18 @@
 				)
 			)
 		)
+		(property "LCSC" "C17605137"
+			(at 0 0 0)
+			(layer "F.SilkS")
+			(hide yes)
+			(uuid "69446561-c057-42d6-97ba-a1dd9ded5a58")
+			(effects
+				(font
+					(size 1.27 1.27)
+					(thickness 0.15)
+				)
+			)
+		)
 		(path "/62adca03-0f5f-4aef-8e1e-363483f74622/25611d77-0974-4534-b4ea-5430c404909d")
 		(sheetname "/MCU/")
 		(sheetfile "mcu.kicad_sch")
@@ -41656,11 +44476,47 @@
 				)
 			)
 		)
-		(property "Description" ""
+		(property "Description" "Polarized capacitor"
 			(at 0 0 0)
 			(layer "F.Fab")
 			(hide yes)
 			(uuid "80e1b552-6747-47af-a693-4fa7c42f33bf")
+			(effects
+				(font
+					(size 1.27 1.27)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "LCSC" "C45783"
+			(at 0 0 0)
+			(layer "F.SilkS")
+			(hide yes)
+			(uuid "33e88026-947f-4675-a62d-dcb34998acca")
+			(effects
+				(font
+					(size 1.27 1.27)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "MPN" "581-TAJB106K010SNJ"
+			(at 0 0 0)
+			(layer "F.SilkS")
+			(hide yes)
+			(uuid "2efecfd7-787a-4e7f-a791-f20c7335ee93")
+			(effects
+				(font
+					(size 1.27 1.27)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "PN" "581-TAJB106K010SNJ"
+			(at 0 0 0)
+			(layer "F.SilkS")
+			(hide yes)
+			(uuid "da1dd4e1-a3b4-463b-b11a-040221482423")
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -41915,7 +44771,7 @@
 				)
 			)
 		)
-		(property "LCSC" "C1523"
+		(property "LCSC" "C66942"
 			(at 0 0 180)
 			(unlocked yes)
 			(layer "F.Fab")
@@ -42715,6 +45571,18 @@
 				)
 			)
 		)
+		(property "LCSC" "C473473"
+			(at 0 0 0)
+			(layer "F.SilkS")
+			(hide yes)
+			(uuid "59d0be77-01a3-4b54-939b-788077f599f7")
+			(effects
+				(font
+					(size 1.27 1.27)
+					(thickness 0.15)
+				)
+			)
+		)
 		(property ki_fp_filters "R_*")
 		(path "/56951be9-e7d0-42f1-a860-fb701fde1659/b0c6d880-a8e4-4f8c-ac51-334d8290d084")
 		(sheetname "/INTERFACES/")
@@ -42880,6 +45748,18 @@
 				)
 			)
 		)
+		(property "LCSC" "C408130"
+			(at 0 0 0)
+			(layer "F.SilkS")
+			(hide yes)
+			(uuid "0a5ec5ca-7b17-4b24-8fb5-c4687f1b30a9")
+			(effects
+				(font
+					(size 1.27 1.27)
+					(thickness 0.15)
+				)
+			)
+		)
 		(property ki_fp_filters "C_*")
 		(path "/cbcf5f36-d6bc-4a44-8f70-36ed899140c5/8ba09bf1-ef17-4aee-9bf8-e9c3ac419f9c")
 		(sheetname "/POWER/")
@@ -42995,7 +45875,7 @@
 				)
 			)
 		)
-		(property "Datasheet" ""
+		(property "Datasheet" "https://jlcpcb.com/partdetail/5885909-CL10B105KB8NQNC/C5199872"
 			(at 0 0 90)
 			(layer "F.Fab")
 			(hide yes)
@@ -43012,6 +45892,90 @@
 			(layer "F.Fab")
 			(hide yes)
 			(uuid "43a22216-0c23-40ec-a134-b4bbab83a2f1")
+			(effects
+				(font
+					(size 1.27 1.27)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "LCSC" "C52923"
+			(at 0 0 0)
+			(layer "F.SilkS")
+			(hide yes)
+			(uuid "49a7e8ee-e8bb-4c18-988e-85b77c49a2af")
+			(effects
+				(font
+					(size 1.27 1.27)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "Resource" ""
+			(at 0 0 0)
+			(layer "F.SilkS")
+			(hide yes)
+			(uuid "e784893c-5021-402c-9d08-0653d0cf9869")
+			(effects
+				(font
+					(size 1.27 1.27)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "pin1" ""
+			(at 0 0 0)
+			(layer "F.SilkS")
+			(hide yes)
+			(uuid "82358127-ebb6-4d1c-b6bc-ca8249796acc")
+			(effects
+				(font
+					(size 1.27 1.27)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "pin2" ""
+			(at 0 0 0)
+			(layer "F.SilkS")
+			(hide yes)
+			(uuid "1d989a60-7093-4071-8d9f-e80f6afaedb0")
+			(effects
+				(font
+					(size 1.27 1.27)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "pin3" ""
+			(at 0 0 0)
+			(layer "F.SilkS")
+			(hide yes)
+			(uuid "8dbdc453-502d-4db4-872f-b4dd36ca2a56")
+			(effects
+				(font
+					(size 1.27 1.27)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "pin4" ""
+			(at 0 0 0)
+			(layer "F.SilkS")
+			(hide yes)
+			(uuid "e5fd96c3-e41f-4f6e-a589-8af88b015db0")
+			(effects
+				(font
+					(size 1.27 1.27)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "pin5" ""
+			(at 0 0 0)
+			(layer "F.SilkS")
+			(hide yes)
+			(uuid "153bc75f-9973-4707-b401-63a7fe884b77")
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -43181,6 +46145,18 @@
 			(effects
 				(font
 					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "LCSC" "C518792"
+			(at 0 0 0)
+			(layer "F.SilkS")
+			(hide yes)
+			(uuid "ba6adced-054d-455f-956f-79a037f16583")
+			(effects
+				(font
+					(size 1.27 1.27)
 					(thickness 0.15)
 				)
 			)
@@ -43427,11 +46403,47 @@
 				)
 			)
 		)
-		(property "Description" ""
+		(property "Description" "Unpolarized capacitor"
 			(at 0 0 0)
 			(layer "F.Fab")
 			(hide yes)
 			(uuid "ae32dd6a-2c5d-48d5-bc1a-5c58b63781e3")
+			(effects
+				(font
+					(size 1.27 1.27)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "LCSC" "C19702"
+			(at 0 0 0)
+			(layer "F.SilkS")
+			(hide yes)
+			(uuid "97bc8a94-e69c-41ff-8161-e7b84cebb6d6")
+			(effects
+				(font
+					(size 1.27 1.27)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "MPN" "810-CGA2B3X7R1H104KB"
+			(at 0 0 0)
+			(layer "F.SilkS")
+			(hide yes)
+			(uuid "e4d6d27b-69b6-4d6f-8758-386713bf5164")
+			(effects
+				(font
+					(size 1.27 1.27)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "PN" "810-CGA2B3X7R1H104KB"
+			(at 0 0 0)
+			(layer "F.SilkS")
+			(hide yes)
+			(uuid "86747ad6-f6eb-4a87-9614-34c2937c74b6")
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -43677,6 +46689,18 @@
 				)
 			)
 		)
+		(property "LCSC" "C304544"
+			(at 0 0 0)
+			(layer "F.SilkS")
+			(hide yes)
+			(uuid "abc0bdbf-c66b-41c3-8b6e-2ce92578d64f")
+			(effects
+				(font
+					(size 1.27 1.27)
+					(thickness 0.15)
+				)
+			)
+		)
 		(property ki_fp_filters "R_*")
 		(path "/56951be9-e7d0-42f1-a860-fb701fde1659/e3144b0d-cba6-40cc-a992-dc3af2176dfa")
 		(sheetname "/INTERFACES/")
@@ -43790,7 +46814,7 @@
 				)
 			)
 		)
-		(property "Datasheet" ""
+		(property "Datasheet" "https://jlcpcb.com/partdetail/13164-CL05A225MQ5NSNC/C12530"
 			(at 0 0 0)
 			(layer "F.Fab")
 			(hide yes)
@@ -43802,11 +46826,95 @@
 				)
 			)
 		)
-		(property "Description" ""
+		(property "Description" "Unpolarized capacitor, small symbol"
 			(at 0 0 0)
 			(layer "F.Fab")
 			(hide yes)
 			(uuid "30da51e3-e14c-4f44-8c60-62ee5898f3a0")
+			(effects
+				(font
+					(size 1.27 1.27)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "LCSC" "C107370"
+			(at 0 0 0)
+			(layer "F.SilkS")
+			(hide yes)
+			(uuid "72ee9d4b-b2b1-4ed6-9b26-6b8e985fc4a2")
+			(effects
+				(font
+					(size 1.27 1.27)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "Resource" ""
+			(at 0 0 0)
+			(layer "F.SilkS")
+			(hide yes)
+			(uuid "34edde58-e6a8-4fa0-9fad-ee9cd02d8f26")
+			(effects
+				(font
+					(size 1.27 1.27)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "pin1" ""
+			(at 0 0 0)
+			(layer "F.SilkS")
+			(hide yes)
+			(uuid "6ca22d0e-2dc4-4765-84d3-1f1bd4c80108")
+			(effects
+				(font
+					(size 1.27 1.27)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "pin2" ""
+			(at 0 0 0)
+			(layer "F.SilkS")
+			(hide yes)
+			(uuid "d84ff60a-1f16-4ca0-bb5c-49a4996a73d1")
+			(effects
+				(font
+					(size 1.27 1.27)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "pin3" ""
+			(at 0 0 0)
+			(layer "F.SilkS")
+			(hide yes)
+			(uuid "4c449823-a415-4ebe-87b8-54f75af8f108")
+			(effects
+				(font
+					(size 1.27 1.27)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "pin4" ""
+			(at 0 0 0)
+			(layer "F.SilkS")
+			(hide yes)
+			(uuid "d31e14d1-6e15-4a63-bcf9-3084dd1e8747")
+			(effects
+				(font
+					(size 1.27 1.27)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "pin5" ""
+			(at 0 0 0)
+			(layer "F.SilkS")
+			(hide yes)
+			(uuid "8add5885-e073-4e9b-bdd8-3c1c8a8a3206")
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -43952,7 +47060,7 @@
 				)
 			)
 		)
-		(property "LCSC" "C22374861"
+		(property "LCSC" "C161416"
 			(at 0 0 0)
 			(unlocked yes)
 			(layer "F.Fab")
@@ -44180,6 +47288,66 @@
 				)
 			)
 		)
+		(property "LCSC" "C23733"
+			(at 0 0 0)
+			(layer "F.SilkS")
+			(hide yes)
+			(uuid "f486dacf-641b-4cfc-864a-5ac5b8f75c31")
+			(effects
+				(font
+					(size 1.27 1.27)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "Circuit Dojo PN" "CAP-4.7U-6.3V-1-0603"
+			(at 0 0 0)
+			(layer "F.SilkS")
+			(hide yes)
+			(uuid "bf41fa34-16f4-496e-9876-ebf78839c9dd")
+			(effects
+				(font
+					(size 1.27 1.27)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "Voltage" ""
+			(at 0 0 0)
+			(layer "F.SilkS")
+			(hide yes)
+			(uuid "e2999947-7d0a-4353-a367-9560242b0894")
+			(effects
+				(font
+					(size 1.27 1.27)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "Manufacturer Part Number" ""
+			(at 0 0 0)
+			(layer "F.SilkS")
+			(hide yes)
+			(uuid "61ac659a-8a43-472e-a706-38a54bc94439")
+			(effects
+				(font
+					(size 1.27 1.27)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "Part Number" ""
+			(at 0 0 0)
+			(layer "F.SilkS")
+			(hide yes)
+			(uuid "1d41e274-e1a2-4a29-8ab9-7161bf1726c7")
+			(effects
+				(font
+					(size 1.27 1.27)
+					(thickness 0.15)
+				)
+			)
+		)
 		(path "/98e1aac4-af48-4762-9c2a-9b5d76c64f4f/57544810-05c4-44e8-9692-2fa394b3b698")
 		(attr smd)
 		(duplicate_pad_numbers_are_jumpers no)
@@ -44340,6 +47508,18 @@
 			(effects
 				(font
 					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "LCSC" "C49654370"
+			(at 0 0 0)
+			(layer "F.SilkS")
+			(hide yes)
+			(uuid "72e3bfbd-87a1-4c57-9388-08fc88236aa7")
+			(effects
+				(font
+					(size 1.27 1.27)
 					(thickness 0.15)
 				)
 			)
@@ -44509,6 +47689,18 @@
 				)
 			)
 		)
+		(property "LCSC" "C408130"
+			(at 0 0 0)
+			(layer "F.SilkS")
+			(hide yes)
+			(uuid "ebfe3ae1-8460-41f8-91d0-8651e45a5d02")
+			(effects
+				(font
+					(size 1.27 1.27)
+					(thickness 0.15)
+				)
+			)
+		)
 		(property ki_fp_filters "C_*")
 		(path "/cbcf5f36-d6bc-4a44-8f70-36ed899140c5/b397b95f-0f66-4b18-a7e7-1d058bbdb6aa")
 		(sheetname "/POWER/")
@@ -44648,7 +47840,7 @@
 				)
 			)
 		)
-		(property "LCSC" "C16193755"
+		(property "LCSC" "C526923"
 			(at 0 0 270)
 			(unlocked yes)
 			(layer "F.Fab")
@@ -44875,7 +48067,7 @@
 				)
 			)
 		)
-		(property "LCSC" "C5199872"
+		(property "LCSC" "C15849"
 			(at 0 0 270)
 			(unlocked yes)
 			(layer "F.Fab")
@@ -45121,6 +48313,18 @@
 			(effects
 				(font
 					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "LCSC" "C88374"
+			(at 0 0 0)
+			(layer "F.SilkS")
+			(hide yes)
+			(uuid "ef9df1b5-f3e3-4e17-b28f-d9d6d640307a")
+			(effects
+				(font
+					(size 1.27 1.27)
 					(thickness 0.15)
 				)
 			)
@@ -45676,6 +48880,18 @@
 				)
 			)
 		)
+		(property "LCSC" "C3152038"
+			(at 0 0 0)
+			(layer "F.SilkS")
+			(hide yes)
+			(uuid "9ecc30fa-93ec-4926-8484-2d06ffcdae3d")
+			(effects
+				(font
+					(size 1.27 1.27)
+					(thickness 0.15)
+				)
+			)
+		)
 		(property ki_fp_filters "R_*")
 		(path "/cbcf5f36-d6bc-4a44-8f70-36ed899140c5/3c317513-7bd9-4613-896a-bf8260da90df")
 		(sheetname "/POWER/")
@@ -45837,6 +49053,18 @@
 			(effects
 				(font
 					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "LCSC" "C79401"
+			(at 0 0 0)
+			(layer "F.SilkS")
+			(hide yes)
+			(uuid "6a1801d8-2fb2-4c28-8925-c2af77832947")
+			(effects
+				(font
+					(size 1.27 1.27)
 					(thickness 0.15)
 				)
 			)
@@ -46213,6 +49441,18 @@
 				)
 			)
 		)
+		(property "LCSC" "C473482"
+			(at 0 0 0)
+			(layer "F.SilkS")
+			(hide yes)
+			(uuid "18ac2d3e-0906-4b8f-8f9f-63a95a27e593")
+			(effects
+				(font
+					(size 1.27 1.27)
+					(thickness 0.15)
+				)
+			)
+		)
 		(property ki_fp_filters "R_*")
 		(path "/cbcf5f36-d6bc-4a44-8f70-36ed899140c5/5915c2dd-01bd-45b2-bb68-3eca0f844836")
 		(sheetname "/POWER/")
@@ -46463,6 +49703,18 @@
 			(effects
 				(font
 					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "LCSC" "C3284550"
+			(at 0 0 0)
+			(layer "F.SilkS")
+			(hide yes)
+			(uuid "c7b0df79-07dd-4bae-aa37-9f979614822f")
+			(effects
+				(font
+					(size 1.27 1.27)
 					(thickness 0.15)
 				)
 			)
