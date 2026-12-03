@@ -77,4 +77,5 @@ Na elke stap de DRC: 16 fouten (led-uitsparingen) en 0 open verbindingen.
 | `viapad.py`, `offcenter.py`, `corners2.py`, `parallel.py` | Analyses: via-in-pad, scheve spooreinden (`offcenter.py bord lijst` geeft de lijst), bochten, parallelle sporen |
 | `filldiff.py`, `fillgrow.py` | Vulling vergelijken tussen twee borden |
 | `render.py` | PNG van een stuk van een koperlaag (`SCALE=px/mm`) |
+| `jlc_pos.py` | JLC-positiebestand uit KiCads positie-export (zelfde opmaak als het bestaande; rotatie 0–360) |
 | `gerbers.sh` | Gerbers + boorbestanden opnieuw naar `productie/gerber` |
