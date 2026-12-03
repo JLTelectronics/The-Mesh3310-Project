@@ -1,11 +1,16 @@
 import re,sys,math,collections
 s=open(sys.argv[1],encoding='utf-8').read()
 nets={m.group(1):m.group(2) for m in re.finditer(r'^\t\(net (\d+) "([^"]*)"\)',s,re.M)}
+def netname(b):
+    m=re.search(r'\(net (\d+)\)',b)
+    if m: return nets.get(m.group(1))
+    m=re.search(r'\(net "([^"]*)"\)',b)
+    return m.group(1) if m else None
 segs=[]
 for m in re.finditer(r'\n\t\(segment\n(.*?)\n\t\)',s,re.S):
     b=m.group(1)
     a=tuple(map(float,re.search(r'\(start ([-\d.]+) ([-\d.]+)\)',b).groups())); e=tuple(map(float,re.search(r'\(end ([-\d.]+) ([-\d.]+)\)',b).groups()))
-    w=float(re.search(r'\(width ([\d.]+)\)',b).group(1)); ly=re.search(r'\(layer "([^"]+)"\)',b).group(1); n=nets.get(re.search(r'\(net (\d+)\)',b).group(1))
+    w=float(re.search(r'\(width ([\d.]+)\)',b).group(1)); ly=re.search(r'\(layer "([^"]+)"\)',b).group(1); n=netname(b)
     L=math.dist(a,e)
     if L>0.2: segs.append((a,e,w,ly,n,L))
 pairs=collections.defaultdict(lambda:[0.0,9,None,set()])

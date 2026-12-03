@@ -67,6 +67,7 @@ Na elke stap de DRC: 16 fouten (led-uitsparingen) en 0 open verbindingen.
 | `lcsc_sync.py` | Velden van de voetafdrukken (LCSC, MPN, ...) gelijk aan het schema; met de DRC-json erbij ook lege/afwijkende velden. Een paar keer herhalen: KiCad meldt per onderdeel één verschil tegelijk |
 | `stompjes.py` | Spooreinden die niet netjes aansluiten: alleen in de vulling ('vlak'), alleen via overlappend koper ('overlap') of nergens/net naast een pad ('los'). `write`: overlap naar de hartlijn, vlak-stompjes weg (nooit op In1/In2 bij GND/+3V3: koppelstukjes tussen eilandjes) |
 | `simio_0312.py` | Eenmalig (03-12-2026): SIM_IO bij U6 en de B.Cu-aansluiting bij de via netjes |
+| `verbreed.py` | Voedingssporen verbreden waar ruimte is (tot 0,4 mm, nooit breder dan de pad waar het in eindigt; afstand en gat-afstand gecontroleerd) |
 | `stubs.py` | Rapport: sporen die over een pad-/viamidden heen schieten en dubbele verbindingen (lussen) per net |
 | `lussen_0312.py` | Eenmalig (03-12-2026): drie dubbele pad-naar-via-verbindingen weg |
 | `dangling.py` | DRC-meldingen `track_dangling`/`via_dangling` oplossen: overschietende einden naar het snijpunt, dode eindjes weg (draait met `/usr/bin/python3`, pcbnew) |
