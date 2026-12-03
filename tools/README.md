@@ -57,6 +57,8 @@ Na elke stap de DRC: 16 fouten (led-uitsparingen) en 0 open verbindingen.
 | `c34_swo_0312.py` | Eenmalig (03-12-2026): +3V3 AD23→C34/C40 en P1.00_SWO onder U13 |
 | `rare_stapjes.py` | Rapport: verspringingen (evenwijdig stuk, kort stapje, evenwijdig stuk), scherpe hoeken, stukken niet op 0/45/90°, bultjes (`… bord uit.json`) |
 | `glad.py` | Vondsten van `rare_stapjes.py` gladstrijken: stuk keten vervangen door ≤ 2 stukken 0/45/90°, of bij een scheef stuk het knikpunt langs het buurstuk schuiven |
+| `glad_via.py` | Zoals `glad.py`, maar mag losse vlak-via's (GND/+3V3 zonder sporen, > 1,5 mm van RF) tot 0,6 mm opschuiven als die het enige obstakel zijn |
+| `viapad_via.py` | Via-in-pad met hetzelfde idee; meldt per via wat er in de weg zit |
 | `stubs.py` | Rapport: sporen die over een pad-/viamidden heen schieten en dubbele verbindingen (lussen) per net |
 | `lussen_0312.py` | Eenmalig (03-12-2026): drie dubbele pad-naar-via-verbindingen weg |
 | `dangling.py` | DRC-meldingen `track_dangling`/`via_dangling` oplossen: overschietende einden naar het snijpunt, dode eindjes weg (draait met `/usr/bin/python3`, pcbnew) |
