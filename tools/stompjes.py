@@ -8,7 +8,8 @@ een ander spoor (zelfde net en laag) ligt. Anders:
 Herstel (write):
   - vlak: het stuk tot aan het vorige knooppunt (via/pad/splitsing) weghalen;
   - overlap: het einde langs de eigen richting verlengen/inkorten tot de hartlijn van het andere spoor (als dat
-    binnen 0,3 mm ligt); anders melden.
+    binnen 0,3 mm ligt); lukt dat niet (evenwijdig), dan een einde op het eindpunt van het andere spoor leggen als
+    dat spoor op 0/45/90° blijft.
 gebruik: /usr/bin/python3 stompjes.py bord.kicad_pcb [write]
 """
 import sys, math, collections, pcbnew
@@ -69,7 +70,26 @@ for k, t, which, p, o in found:
         if X and math.dist(X, p) < 0.3:
             tt, d = seg_proj(X, mm(o.GetStart()), mm(o.GetEnd()))
             if -1e-3 <= tt <= 1 + 1e-3:
-                (t.SetStart if which == 'a' else t.SetEnd)(V(X)); fixed += 1; print('hartlijn', t.GetNetname(), '(%.3f,%.3f)' % X)
+                (t.SetStart if which == 'a' else t.SetEnd)(V(X)); fixed += 1; print('hartlijn', t.GetNetname(), '(%.3f,%.3f)' % X); continue
+        # (bijna) evenwijdig: een einde precies op het eindpunt van het andere leggen, als dat spoor daarbij op 0/45/90° blijft
+        def ang_ok(a, b):
+            if math.dist(a, b) < 1e-6: return False
+            d = math.degrees(math.atan2(b[1] - a[1], b[0] - a[0])) % 45
+            return min(d, 45 - d) < 0.05
+        oa, oe = mm(o.GetStart()), mm(o.GetEnd())
+        q = min((oa, oe), key=lambda c: math.dist(c, p))         # eindpunt van het andere spoor het dichtst bij
+        qo = oe if q == oa else oa
+        if math.dist(q, p) < 0.3:
+            if ang_ok(other, q):                                     # eigen einde naar het eindpunt van het andere spoor
+                (t.SetStart if which == 'a' else t.SetEnd)(V(q)); fixed += 1; print('naar eindpunt', t.GetNetname(), '(%.3f,%.3f)' % q)
+            elif ang_ok(qo, p):                                      # eindpunt van het andere spoor naar ons einde
+                (o.SetStart if q == oa else o.SetEnd)(V(p)); fixed += 1; print('ander naar eindpunt', t.GetNetname(), '(%.3f,%.3f)' % p)
+            elif 'RF' not in t.GetNetClassName() and t.GetNetname() != 'ANT':
+                # einden die net langs elkaar stoppen: allebei naar het snijpunt van hun lijnen
+                X = intersect(other, p, qo, q)
+                if X and math.dist(X, p) < 0.3 and math.dist(X, q) < 0.3 and math.dist(X, other) > 0.05 and math.dist(X, qo) > 0.05:
+                    (t.SetStart if which == 'a' else t.SetEnd)(V(X)); (o.SetStart if q == oa else o.SetEnd)(V(X)); fixed += 1
+                    print('snijpunt', t.GetNetname(), '(%.3f,%.3f)' % X)
     elif k == 'vlak':
         # terug langs de keten; alleen weghalen als die bij een via van hetzelfde net uitkomt die zelf al in de
         # vulling op deze laag staat (dan voegt het stuk niets toe). Eindigt hij op een pad: alleen melden.
