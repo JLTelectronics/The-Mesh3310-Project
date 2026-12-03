@@ -32,6 +32,8 @@ NETJES_GANG=0 NETJES_I2_KOST=3 ~/.local/venvs/pcb/bin/python router/netjes_per_n
   - `ROUTER_RF_KEEPOUT=0.8`: binnen 0,8 mm van RF-koper (netklassen met RF/ANT) geen ander koper op F.Cu en dus geen
     via's van andere netten (massastrook tussen RF-spoor en via-hek blijft heel). `NETJES_FORCEER=1`: nieuwe route ook
     nemen als de oude goedkoper is (bv. omdat de oude in zo'n keepout ligt).
+  - Viaprijs: `NETJES_VIA` (keuring) en `DOOLHOF_VIA_KOST` (zoeken), standaard 40 rastercellen (2 mm spoor). Voor
+    lange netten die anders veel van laag wisselen 200–500 gebruiken.
   - De keuring vergelijkt met het aantal DRC-fouten bij de start (de 16 bekende randmeldingen van de
     backlight-led-uitsparingen), niet met nul.
 - Werkt in KiCad 10-formaat en vult de zones met `kicad-cli` (de DRC draait met `--refill-zones`).
@@ -61,6 +63,7 @@ Na elke stap de DRC: 16 fouten (led-uitsparingen) en 0 open verbindingen.
 | `glad_via.py` | Zoals `glad.py`, maar mag losse vlak-via's (GND/+3V3 zonder sporen, > 1,5 mm van RF) tot 0,6 mm opschuiven als die het enige obstakel zijn |
 | `viapad_via.py` | Via-in-pad met hetzelfde idee; meldt per via wat er in de weg zit |
 | `silk.py` | Silkscreen-meldingen van de DRC oplossen in het bord: lijnen inkorten bij pads/rand/andere opdruk, pin-1-merken tot 1 mm verschuiven, overlappende testpuntcirkels weg (`PYTHONPATH=<shapely> /usr/bin/python3 silk.py bord drc.json`) |
+| `lengtes.py` | Spoorlengtes en via's per groep (QSPI, USB, I2S, LoRa-SPI, SIM), voor één of twee borden |
 | `stubs.py` | Rapport: sporen die over een pad-/viamidden heen schieten en dubbele verbindingen (lussen) per net |
 | `lussen_0312.py` | Eenmalig (03-12-2026): drie dubbele pad-naar-via-verbindingen weg |
 | `dangling.py` | DRC-meldingen `track_dangling`/`via_dangling` oplossen: overschietende einden naar het snijpunt, dode eindjes weg (draait met `/usr/bin/python3`, pcbnew) |

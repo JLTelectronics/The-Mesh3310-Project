@@ -34,7 +34,7 @@ REL_N = None
 HV_PAD_D = None                    # afstand (mm) tot de dichtstbijzijnde HV-pad (alle lagen samen)
 LV_PAD_D = None                    # idem tot de dichtstbijzijnde niet-HV-pad
 IN1_VLAK = None                    # cellen binnen een vlak op In1
-VIA_KOST = 40.0                       # in cellen
+VIA_KOST = float(os.environ.get("DOOLHOF_VIA_KOST", "40"))   # in cellen (0,05 mm); hoger = minder via's
 MAX_STAP = int(os.environ.get("DOOLHOF_MAX_STAP", "8000000"))   # A*-zoeklimiet (zachte kosten verkennen meer)
 RAND = 0.5                            # koper tot printrand/sleuf (mm)
 EXTRA_MARGE = float(os.environ.get("DOOLHOF_EXTRA_MARGE", "0"))

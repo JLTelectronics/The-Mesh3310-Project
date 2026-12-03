@@ -9,7 +9,8 @@ import sys, math, collections, pcbnew
 MIN = 0.06
 import os, json
 # plekken (x, y) waar samenvoegen een afstandsfout gaf: daar binnen 1 mm niets samenvoegen
-SKIP = json.load(open(os.environ['DEDUPE_SKIP'])) if os.environ.get('DEDUPE_SKIP') else []
+_skip = os.environ.get('DEDUPE_SKIP') or os.path.join(os.path.dirname(os.path.abspath(__file__)), 'dedupe_overslaan.json')
+SKIP = json.load(open(_skip)) if os.path.exists(_skip) else []   # standaard tools/dedupe_overslaan.json
 B = pcbnew.LoadBoard(sys.argv[1]); WRITE = len(sys.argv) > 2 and sys.argv[2] == 'write'
 mm = lambda p: (pcbnew.ToMM(p.x), pcbnew.ToMM(p.y))
 V = lambda q: pcbnew.VECTOR2I(pcbnew.FromMM(q[0]), pcbnew.FromMM(q[1]))
