@@ -1,6 +1,6 @@
 """Spoorlengtes per groep (QSPI, USB, I2S, SPI naar LoRa, SIM) voor één of twee borden. gebruik: /usr/bin/python3 lengtes.py bord [bord2]"""
 import sys, re, math, collections, pcbnew
-GROEPEN = {'QSPI': r'QSPI', 'USB_nRF': r'NRF_USB_D|DIODE_USB_D', 'USB_conn': r'^/USB_D[+-]$', 'I2S': r'I2S_', 'LoRa-SPI': r'LORA_(SCK|MOSI|MISO|SPI_NSS)', 'SIM': r'SIM_(CLK|IO|RST)'}
+GROEPEN = {'QSPI': r'QSPI', 'USB_nRF': r'NRF_USB_D|DIODE_USB_D', 'USB_conn': r'^/USB_D[+-]$', 'I2S': r'I2S_', 'LoRa-SPI': r'LORA_(SCK|MOSI|MISO|SPI_NSS)', 'SIM': r'SIM_(CLK|IO|RST)', 'Kristal 32 MHz nRF52840': r'^XC[12]$', 'Kristal 32 kHz nRF52840': r'^XL[12]$', 'Kristal LoRa': r'LORA/XT[AB]', 'Display-SPI': r'DSP_(SCK|SDIN|CSN|D)'}
 def lengths(path):
     B = pcbnew.LoadBoard(path); L = collections.defaultdict(float); V = collections.Counter()
     for t in B.GetTracks():
