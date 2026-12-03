@@ -60,6 +60,7 @@ Na elke stap de DRC: 16 fouten (led-uitsparingen) en 0 open verbindingen.
 | `col3_0312.py` | Eenmalig (03-12-2026): COL_3 langs Q5/Q6 recht, 0,127 mm |
 | `glad_via.py` | Zoals `glad.py`, maar mag losse vlak-via's (GND/+3V3 zonder sporen, > 1,5 mm van RF) tot 0,6 mm opschuiven als die het enige obstakel zijn |
 | `viapad_via.py` | Via-in-pad met hetzelfde idee; meldt per via wat er in de weg zit |
+| `silk.py` | Silkscreen-meldingen van de DRC oplossen in het bord: lijnen inkorten bij pads/rand/andere opdruk, pin-1-merken tot 1 mm verschuiven, overlappende testpuntcirkels weg (`PYTHONPATH=<shapely> /usr/bin/python3 silk.py bord drc.json`) |
 | `stubs.py` | Rapport: sporen die over een pad-/viamidden heen schieten en dubbele verbindingen (lussen) per net |
 | `lussen_0312.py` | Eenmalig (03-12-2026): drie dubbele pad-naar-via-verbindingen weg |
 | `dangling.py` | DRC-meldingen `track_dangling`/`via_dangling` oplossen: overschietende einden naar het snijpunt, dode eindjes weg (draait met `/usr/bin/python3`, pcbnew) |
