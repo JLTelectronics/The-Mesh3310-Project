@@ -97,7 +97,11 @@ class Board:
     def nclass(self, n):
         if n in self.assign: return self.assign[n][0]
         for p in self.pats:
+            # KiCad-patronen zijn jokertekens of reguliere expressies (bv. '/.*(USB)_D[+-]')
             if fnmatch.fnmatch(n or '', p['pattern']): return p['netclass']
+            try:
+                if re.fullmatch(p['pattern'], n or ''): return p['netclass']
+            except re.error: pass
         return 'Default'
     def clr(self, a, b):
         return max(self.ncl.get(self.nclass(a), 0.127), self.ncl.get(self.nclass(b), 0.127))

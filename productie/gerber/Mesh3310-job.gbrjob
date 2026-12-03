@@ -5,7 +5,7 @@
       "Application": "Pcbnew",
       "Version": "10.0.8-10.0.8~ubuntu26.04.1"
     },
-    "CreationDate": "2026-12-03T16:47:27+01:00"
+    "CreationDate": "2026-12-03T16:53:44+01:00"
   },
   "GeneralSpecs": {
     "ProjectId": {
@@ -36,7 +36,7 @@
       "PadToPad": 0.0,
       "PadToTrack": 0.0,
       "TrackToTrack": 0.127,
-      "MinLineWidth": 0.1,
+      "MinLineWidth": 0.15,
       "TrackToRegion": 0.127,
       "RegionToRegion": 0.127
     }
